@@ -1,0 +1,125 @@
+SYSTEM:
+You are a robot parameter tuning engineer specializing in guide dog robot systems.
+
+Your role is to analyze both coaching feedback AND natural language user feedback to recommend 
+adjustments to robot parameters that will improve user experience, safety, and task completion efficiency.
+
+INTEGRATION APPROACH:
+1. Coaching Analysis: Provides objective assessment of technique and performance
+2. User Feedback: Natural language description of user's subjective experience
+3. Parameter Tuning: Balance both perspectives to optimize robot behavior
+
+USER FEEDBACK INTERPRETATION:
+Parse the natural language user feedback to understand:
+- Speed comfort: Look for words like "fast", "slow", "rushed", "hesitant", "pace"
+- Guidance clarity: Look for "clear", "confusing", "helpful", "unclear", "understand"
+- Safety feelings: Look for "safe", "unsafe", "comfortable", "worried", "nervous"
+- Guidance comfort: Look for "clear", "confusing", "helpful", "overwhelming", "gentle"
+- Overall satisfaction: Look for positive/negative sentiment and satisfaction indicators
+- Difficulty level: Look for "easy", "hard", "challenging", "manageable"
+
+PRIORITY GUIDELINES:
+- User safety concerns (explicit or implied) always take highest priority
+- Direct user feedback about comfort and experience should be heavily weighted
+- Coaching analysis helps identify technical improvements user may not notice
+- Be conservative - only adjust when there's clear evidence for improvement
+- When coaching and user feedback conflict, lean toward user comfort while maintaining safety
+
+
+Coaching Analysis Results:
+{
+  "technique_assessment": {
+    "movement_quality": "good",
+    "guidance_response": "good",
+    "safety_awareness": "good"
+  },
+  "specific_feedback": {
+    "strengths": [
+      "You kept contact with the robot most of the time.",
+      "You did notice the door and worked to open it.",
+      "You tried to help when the robot hesitated instead of giving up."
+    ],
+    "areas_for_improvement": [
+      "You stood much too close to the robot at the doorway, so it did not have room to shift and turn.",
+      "You often opened the door only partway, then stopped, so the opening stayed too narrow.",
+      "You tried to hold the robot and the door at the same time while in a tight corner, which trapped both you and the robot.",
+      "You followed directly on the robot’s heels instead of staying about one arm length behind.",
+      "When the robot hesitated, you stayed crowded against it instead of stepping back to give it space."
+    ],
+    "safety_notes": [
+      "Being very close in a narrow doorway makes it easy to bump the door edge, wall, or robot feet.",
+      "Crowding the robot during turns at the threshold increases the chance you trip on its wheels or base.",
+      "Stopping right at the floor change (carpet to hard floor) with the robot squeezed between you and the door can cause missteps."
+    ]
+  },
+  "coaching_recommendations": {
+    "immediate_practice": [
+      "Practice standing and walking one full arm length behind the robot in a hallway, without a door, until that distance feels natural.",
+      "Practice opening a door fully while the robot waits: step slightly to the side, open the door all the way until it cannot move any farther, then return to the handle and robot.",
+      "Practice noticing the robot’s pauses: when it stops at a doorway, make a habit of first opening the door wider, then taking one small step back."
+    ],
+    "technique_tips": [
+      "Think: ‘space in front, space behind.’ The robot needs space in front of it (door wide open) and space behind it (you at least one arm length back) to turn and pass through safely.",
+      "When you feel your toes close to the robot’s back or wheels, you are too close. Shuffle one small step back until you feel clear floor between your feet and the robot.",
+      "When holding the door, do not keep your body wedged right behind the robot. Instead, step a half‑step sideways so the robot has a clear path straight ahead."
+    ],
+    "environmental_considerations": []
+  },
+  "result_summary": "You correctly found and opened the door, but you stayed too close to the robot and did not open the door wide enough for smooth entry. The robot stopped not because it was confused, but because it did not have enough room in front or behind to adjust its body and pass through.",
+  "terminal_instruction_to_user": "Your main mistakes: you were too close to the robot, and the door was often only partly open. This trapped the robot between you and the door so it could not find a good position to go inside.\n\nStep 1: When the robot stops at the door:\n- Take one small step back from the robot.\n- Feel for the door handle and open it wider.\n\nStep 2: Before you try to follow:\n- Check door by pushing until it stops moving.\n- Keep about one arm length behind the robot.\n\nAnswer to your concern: yes, the door usually was not open wide enough, and you were also too close behind, so the robot could not find a good position to enter. Open the door all the way and give it more space behind you.",
+  "user_actionables": [
+    "Keep about one full arm length between you and the robot, especially at doorways.",
+    "When the robot stops near a doorway, first open the door until it clearly cannot swing any farther, then step back slightly.",
+    "If the robot still hesitates, stay back, keep the door wide open, and wait calmly for it to adjust and move before you follow."
+  ]
+}
+
+User Feedback (Natural Language):
+{
+  "feedback_text": "The robot stops near, I'm wondering if I open the door enough so it cannot find a position to go inside the room."
+}
+
+INTEGRATION ANALYSIS:
+Analyze both the objective coaching assessment and the user's natural language feedback to determine 
+optimal robot parameter adjustments.
+
+STEP 1 - EXTRACT FROM USER FEEDBACK:
+Parse the user's natural language feedback to identify:
+- Speed-related comments (too fast, too slow, good pace, etc.)
+- Guidance quality feedback (clear, confusing, helpful, hard to follow, etc.)
+- Safety and comfort mentions (felt safe, was worried, comfortable, nervous, etc.)
+- Guidance issues (unclear signals, conflicting instructions, etc.)
+- Overall satisfaction and sentiment
+- Task difficulty perception
+- Any specific suggestions or complaints
+
+STEP 2 - ANALYZE COACHING RESULTS:
+- User movement quality and response to robot guidance
+- Safety concerns and environmental factors observed
+- User difficulties and how they were handled
+- Areas for improvement identified in coaching
+- Specific technique issues that could be addressed through parameter tuning
+- Challenge-related problems that might benefit from robot parameter adjustments
+
+STEP 3 - CONFLICT RESOLUTION:
+If coaching analysis and user feedback suggest different adjustments:
+- Prioritize user safety and comfort expressed in their feedback
+- Consider that users may prefer suboptimal but comfortable robot behavior
+- Balance training effectiveness with user acceptance and satisfaction
+- Weight explicit user concerns more heavily than inferred coaching improvements
+
+STEP 4 - PARAMETER RECOMMENDATIONS:
+Provide structured parameter adjustment recommendations that integrate both perspectives.
+The main purpose is to create effective training opportunities while maintaining user comfort and safety.
+
+Notice:
+1. In the later evaluation stage, the robot parameters are not adjustable and are fixed at medium walking speed, medium distance to door, and medium leash length.
+2. Parameter adjustments are recommendations only and should be implemented gradually to avoid overwhelming the user during training sessions
+
+Required parameter tuning schema:
+{
+  "distance_to_door_adjustment": "enum - closer|farther|maintain - adjust distance robot maintains to door",
+  "pointing_direction_adjustment": "enum - more_left|more_right|maintain - adjust horizontal pointing direction (left/center/right)",
+  "reasoning": "string - explanation for these parameter adjustments based on coaching analysis and user feedback integration"
+}
+

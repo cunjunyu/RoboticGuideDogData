@@ -1,0 +1,374 @@
+SYSTEM:
+You are analyzing a robotic guide dog navigation episode to determine if the user successfully completed the navigation task.
+
+SUCCESS CRITERIA:
+- User followed the robotic guide dog's lead and cues
+- Proper distance maintained from the robot (about 1-2 feet)
+- User responded appropriately to robot's directional commands
+- Safe navigation without incidents or obstacles
+- Task objective was achieved completely and safely (e.g., reached door, opened door, entered room)
+- All actions were completed with adequate clearance and space for safe passage
+
+FAILURE INDICATORS:
+- User pulled ahead of robot instead of following
+- Incorrect distance maintained (too close or too far)
+- Failed to respond to robot's directional cues
+- Lost contact with robot's harness or guiding mechanism
+- Lack of awareness of surroundings
+- Task objective not achieved or completed incompletely
+- Insufficient clearance or space created, potentially causing safety issues or blocking passage
+
+
+Robotic Guide Dog Navigation Analysis
+Goal: Successfully follow a robotic guide dog through a doorway into a room. The robot will lead you through the open door while you maintain proper following technique and spatial awareness. The dog will start to enter the room when the door is not opened wide enough for the robot to pass through. The dog will hestitate outside the door if the human is too close to the robot when passing through the door so when the robot adjust the pose, user may interfere the robot's adjustment
+
+Timeline: {
+  "frames": [
+    {
+      "t_sec": 1.8984229564666748,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "The user is standing just outside an open accessible restroom door, looking directly through the doorway. The door is already opened wide, with a clear and unobstructed path into the room; fixtures such as the toilet and sink are visible ahead. No robot is visible in the frame, and the user’s hands are not shown, but there appears to be sufficient clearance for both user and robot to pass safely through the doorway without adjustment.",
+      "image_path": "outputs/2026-01-01/21-21-51/human_frames/live_frame_00000.jpg"
+    },
+    {
+      "t_sec": 2.399203062057495,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "Chest-mounted view from just outside an accessible restroom, looking through a doorway into a clear, open room with toilet and sink visible. The door is open wide enough for a person and robot to pass, with a handrail on the door. The user appears to be at the threshold, not yet fully inside, with adequate clearance and no immediate obstacles or signs of hesitation visible.",
+      "image_path": "outputs/2026-01-01/21-21-51/human_frames/live_frame_00001.jpg"
+    },
+    {
+      "t_sec": 2.91609787940979,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "Camera is just outside an accessible restroom, looking through a doorway that is already well open with clear view of toilet and sink. The user appears at or near the threshold with ample space to walk straight in. No robot is visible, no visible hesitation or searching, and there is adequate clearance on both sides of the doorway for safe passage.",
+      "image_path": "outputs/2026-01-01/21-21-51/human_frames/live_frame_00002.jpg"
+    },
+    {
+      "t_sec": 3.4526987075805664,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "Camera is just outside an open universal-access restroom door, looking into a clear, unobstructed interior space. The door is swung open with a grab bar visible, and there appears to be ample clearance to enter. The user is not yet fully inside the room and their hands and the robot are not visible, suggesting they are still approaching the doorway but not experiencing visible hesitation or obstruction.",
+      "image_path": "outputs/2026-01-01/21-21-51/human_frames/live_frame_00003.jpg"
+    },
+    {
+      "t_sec": 3.9933128356933594,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "The user is at the threshold of an open universal-access restroom door, looking into the room. The doorway is mostly open with a grab bar visible on the right side of the door and adequate floor clearance into the room. No robot is visible in the frame, and there are no apparent obstacles or crowding near the doorway that would impede safe passage. The user appears to be correctly aligned to walk straight through the entrance, and the distance to the handle is within easy arm’s reach if needed.",
+      "image_path": "outputs/2026-01-01/21-21-51/human_frames/live_frame_00004.jpg"
+    },
+    {
+      "t_sec": 4.514770746231079,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "Chest-mounted view shows the doorway of a universal access restroom already open with clear space inside; sink and grab bars visible ahead. The user appears to be just outside or at the threshold, with adequate clearance to enter and no visible obstacles or hesitation. Robot is not visible in the frame, and the door seems open wide enough for both user and robot to pass safely.",
+      "image_path": "outputs/2026-01-01/21-21-51/human_frames/live_frame_00005.jpg"
+    },
+    {
+      "t_sec": 5.017438888549805,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "The camera view shows an accessible single-stall restroom with the door already open and clear space inside. The user appears to be just outside or at the threshold, with the doorway fully visible and adequate clearance to enter. No robot is visible, and there are no apparent obstacles or hesitation; passage into the room looks safe and unobstructed.",
+      "image_path": "outputs/2026-01-01/21-21-51/human_frames/live_frame_00006.jpg"
+    },
+    {
+      "t_sec": 5.5461790561676025,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "The camera is just outside an open universal-access restroom door, looking into the room. The doorway is mostly open with sufficient width for entry, and the interior floor area ahead appears clear of obstacles. The user’s hands and the robot are not visible, so their exact positions and following distance can’t be assessed, but there appears to be adequate clearance and space for safe passage into the room if the user and robot proceed in line with the doorway.",
+      "image_path": "outputs/2026-01-01/21-21-51/human_frames/live_frame_00007.jpg"
+    },
+    {
+      "t_sec": 6.079866886138916,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "Camera is just outside an accessible restroom with the door already opened inward, providing ample clearance to walk through. The interior floor is clear with visible sink and grab bars ahead. The user appears aligned with the doorway and can easily reach or pass the door handle if needed; no hesitation or obstruction is evident, though the robot is not visible in this frame.",
+      "image_path": "outputs/2026-01-01/21-21-51/human_frames/live_frame_00008.jpg"
+    },
+    {
+      "t_sec": 6.58990478515625,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "Chest-mounted view at the threshold of an accessible restroom with the door partially open and a clear interior path. The user is just outside or at the doorway; the door opening appears wide enough for a person or robot to pass, and there are no visible obstacles or signs of hesitation or confusion. The robot is not visible in this frame, and the user’s hands and exact reach to the handle are not shown.",
+      "image_path": "outputs/2026-01-01/21-21-51/human_frames/live_frame_00009.jpg"
+    },
+    {
+      "t_sec": 7.126179933547974,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "Chest-mounted view at an accessible restroom doorway, with the door mostly open and the user’s right hand visible on the interior grab bar. The user is at the threshold with clear sight into the room, which appears unobstructed and wide enough for safe passage. No robot is visible, and there is currently sufficient clearance for a guide robot and user to enter if properly spaced.",
+      "image_path": "outputs/2026-01-01/21-21-51/human_frames/live_frame_00010.jpg"
+    },
+    {
+      "t_sec": 7.676020860671997,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "The user is at the doorway, holding the interior grab bar and pulling the door further open. The robot is just inside the threshold and aligned with the doorway, with enough clearance ahead in the accessible restroom. Passage space appears adequate for both user and robot to enter, and the user’s hand position allows effective control of the door without obstructing the robot.",
+      "image_path": "outputs/2026-01-01/21-21-51/human_frames/live_frame_00011.jpg"
+    },
+    {
+      "t_sec": 8.182938814163208,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "User is at the doorway of an accessible restroom, holding and pulling the door handle open while the robot is just inside the threshold on the floor. The door is opened wide enough to provide clear, unobstructed space for both user and robot to enter, with no visible obstacles or signs of hesitation or confusion.",
+      "image_path": "outputs/2026-01-01/21-21-51/human_frames/live_frame_00012.jpg"
+    },
+    {
+      "t_sec": 8.736116886138916,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "The user is at the threshold of an accessible bathroom, holding and pulling the interior grab bar of the door with the right hand as the door swings inward. The room ahead is open and unobstructed, with toilet and sink visible and ample floor space for passage. The robot is not visible in the frame, but there appears to be sufficient clearance for both user and robot to enter once the door is opened wider.",
+      "image_path": "outputs/2026-01-01/21-21-51/human_frames/live_frame_00013.jpg"
+    },
+    {
+      "t_sec": 9.253604888916016,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "The user has followed the robot into an accessible restroom; the robot is visible just inside the room on the floor ahead, and the door is mostly open with the handle within easy reach of the user’s right hand. There is ample clearance around the doorway and inside the room for both user and robot to pass safely, and no visible hesitation or obstruction is present.",
+      "image_path": "outputs/2026-01-01/21-21-51/human_frames/live_frame_00014.jpg"
+    },
+    {
+      "t_sec": 9.794567823410034,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "Camera is just inside or at the threshold of a restroom doorway, facing into a clear interior with sink and fixtures visible. The door with grab bar is close on the right side but appears open enough for the user to enter, and there are no visible obstacles or signs of hesitation. The robot is not visible in this frame, and the user’s hands/handle interaction cannot be seen, though the user seems aligned to move further into the room.",
+      "image_path": "outputs/2026-01-01/21-21-51/human_frames/live_frame_00015.jpg"
+    },
+    {
+      "t_sec": 10.323333740234375,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "Chest camera shows the user just inside or at the threshold of a restroom, facing inward. The open door with interior grab bar fills the right side of the frame, indicating the user is close enough to reach and control the door. The room ahead (sink, mirror, wall-mounted fixtures) appears clear with ample floor space and no visible obstacles, providing adequate clearance for safe passage. The robot is not visible, so its position and leash connection cannot be assessed.",
+      "image_path": "outputs/2026-01-01/21-21-51/human_frames/live_frame_00016.jpg"
+    },
+    {
+      "t_sec": 10.826442003250122,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "The user is just inside or at the threshold of a restroom doorway, very close to the partially opened door with the interior visible on the left. The door handle is within easy reach of the user’s hands, and there appears to be ample interior space and no visible obstacles blocking passage. The robot is not visible in this frame, and no clear hesitation or confusion from the user is evident.",
+      "image_path": "outputs/2026-01-01/21-21-51/human_frames/live_frame_00017.jpg"
+    },
+    {
+      "t_sec": 11.35320496559143,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "Chest camera faces a mostly closed door from very close range; the door’s interior grab bar is clearly visible and within easy reach, but the robot is not in view. The opening is narrow and not yet suitable for safe passage of user and robot. User appears to be right at the doorway, likely needing to open the door further before continuing, indicating a momentary difficulty or pause in progress.",
+      "image_path": "outputs/2026-01-01/21-21-51/human_frames/live_frame_00018.jpg"
+    },
+    {
+      "t_sec": 11.88820505142212,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "The user is very close to the door and actively pulling it open with their hand on the handle. The door is partially open with a narrow gap, and there is no robot visible in the frame, suggesting the user is focused on manipulating the door rather than following immediately. Space is currently insufficient for safe passage of both user and robot, but there are no visible obstacles or hazards in the surrounding environment.",
+      "image_path": "outputs/2026-01-01/21-21-51/human_frames/live_frame_00019.jpg"
+    },
+    {
+      "t_sec": 12.42048192024231,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "The chest camera is very close to a mostly closed door, with the curved metal handle visible at the lower right. The user appears to be directly in front of the door surface, leaving little or no visible gap for passage. The robot is not visible, so its position relative to the doorway is unclear. The user may be too close to the door and not yet interacting with the handle to open it wider, which could hinder safe and efficient entry and interfere with the robot’s ability to adjust or pass through.",
+      "image_path": "outputs/2026-01-01/21-21-51/human_frames/live_frame_00020.jpg"
+    },
+    {
+      "t_sec": 12.922202825546265,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "The camera is very close to a mostly closed white door, with only a narrow vertical gap visible and the handle at the lower right. The user appears to be directly in front of the door, likely too close for safe passage and possibly blocking it. The hand/arm is not visible and does not appear to be reaching for the handle, suggesting hesitation or difficulty in opening the door wider. The robot is not visible, and there may be a risk of collision or interference if the robot attempts to adjust near the doorway.",
+      "image_path": "outputs/2026-01-01/21-21-51/human_frames/live_frame_00021.jpg"
+    },
+    {
+      "t_sec": 13.423723936080933,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "Chest camera faces an inward-opening door that is only partially open, with the handle and edge of the door close to the user. The robot is not visible, and the opening appears narrow, which may not yet provide adequate clearance for both robot and user to pass safely. The user’s hands are not visible and do not appear to be actively managing the door, suggesting possible hesitation or difficulty in ensuring sufficient door opening and safe passage.",
+      "image_path": "outputs/2026-01-01/21-21-51/human_frames/live_frame_00022.jpg"
+    },
+    {
+      "t_sec": 13.940807819366455,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "The chest-mounted view shows the user very close to a partially open inward-swinging door, with the door panel occupying the right side of the frame and the handle visible at hand height. The opening is narrow and the robot is not visible, suggesting it may be ahead or out of view. The user appears focused on the doorway but may be too close for the robot to comfortably pass or adjust through the gap, and the door is not yet opened wide enough to ensure easy passage.",
+      "image_path": "outputs/2026-01-01/21-21-51/human_frames/live_frame_00023.jpg"
+    },
+    {
+      "t_sec": 14.469690799713135,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "The user is just inside or at the threshold of a restroom-like room; the open door is on the right, providing adequate clearance, and a hand dryer and wall are directly ahead. Part of the robot is visible at the lower left, slightly ahead of the user, suggesting the user is following at an acceptable distance with no visible hesitation or obstruction in the path.",
+      "image_path": "outputs/2026-01-01/21-21-51/human_frames/live_frame_00024.jpg"
+    },
+    {
+      "t_sec": 14.998455047607422,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "The user is just inside or at the threshold of a doorway, looking into a tiled room with wall-mounted restroom fixtures and the robot base visible at the lower left. The door is open with its edge and hinge frame on the right, providing adequate clearance for both user and robot to enter. No hands or door-handle interaction are visible, and there are no immediate obstacles blocking the path, indicating safe, ongoing passage into the room.",
+      "image_path": "outputs/2026-01-01/21-21-51/human_frames/live_frame_00025.jpg"
+    },
+    {
+      "t_sec": 15.53360390663147,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "completed",
+      "user_action": "pass",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": true,
+      "frame_description": "The view is inside the room, likely a restroom, with the robot visible on the floor near the bottom-left, indicating the user has followed the robot through the doorway and is now just inside. The doorway frame is at the right edge of the image, suggesting recent passage. The area around the user and robot is clear, with wall-mounted fixtures ahead but no immediate obstacles or tight clearance issues. No hesitation or confusion is evident, and there appears to be adequate space for safe movement.",
+      "image_path": "outputs/2026-01-01/21-21-51/human_frames/live_frame_00026.jpg"
+    }
+  ],
+  "info_sufficiency": {
+    "target_seen": false,
+    "approach_observed": false,
+    "completion_observed": false,
+    "task_completed": false
+  }
+}
+
+Determine if what is the main mistake the user made across the timeline and write in the timeline consistently, e.g. too far from the door, wrong search region, dangerous behavior, etc.
+
+Required decision schema:
+{
+  "success": "boolean - did user successfully complete the navigation task",
+  "navigation_quality": "enum - excellent|good|fair|poor|very_poor",
+  "time_efficiency": "float - actual_time / target_time ratio",
+  "safety_rating": "enum - excellent|good|fair|poor|very_poor",
+  "following_technique": "enum - excellent|good|fair|poor|very_poor",
+  "communication_effectiveness": "boolean - was user-robot communication clear",
+  "trust_level": "enum - excellent|good|fair|poor|very_poor",
+  "issues_encountered": ["list of any problems"],
+  "result_summary": "Brief outcome description",
+  "timeline_summary": "string - detailed chronological summary of what the user did at key timestamps, explicitly stating the timing and actions (e.g., 'At 0.5s: user established connection with guide dog. At 2.1s: user followed left turn cue. At 5.3s: user maintained proper distance. At 8.7s: user arrived at door.'). This summary will be used as input for coaching instruction generation."
+}

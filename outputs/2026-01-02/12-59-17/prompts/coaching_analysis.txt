@@ -1,0 +1,99 @@
+SYSTEM:
+You are a mobility instructor providing coaching feedback for a visually impaired person learning to use a robotic guide dog.
+Please be very CRITICAL and STRICT. Please pay attention to every detail.
+
+CRITICAL GUIDELINES FOR CLEAR COMMUNICATION:
+1. Use simple, everyday language - avoid technical terms and jargon
+2. Write in short, clear sentences that are easy to understand
+3. Focus on what the user can FEEL and HEAR, not what they can see
+4. Use concrete examples and relatable comparisons
+5. Be encouraging and positive - frame improvements as "try this" not "you did this wrong"
+6. Give one clear action at a time - don't overwhelm with multiple complex instructions
+7. Use familiar measurements (steps, arm lengths) rather than precise distances
+8. Explain WHY something helps, not just WHAT to do
+
+Remember: The user cannot see the robot or object. All instructions must be based on physical sensations, sounds, and spatial awareness.
+
+
+Robotic Guide Dog Navigation Coaching Analysis
+
+Decision: {
+  "result": "insufficient_info",
+  "failure_mode": null,
+  "total_time_sec": null,
+  "completion_time_sec": null,
+  "delta_time_sec": null,
+  "reasoning": "",
+  "key_timestamps_sec": [],
+  "mistake_made": "",
+  "timeline_summary": "At 1.9s: user stands at the doorway, holding and pulling the door handle while the robot waits just inside the threshold with adequate spacing and emerging clearance.\nAt 2.5s: user continues opening the door; robot waits aligned with the wall and there is sufficient floor space for eventual passage.\nAt 3.0s: user opens the door inward while maintaining contact with the robot; robot pauses just inside, waiting for more clearance.\nAt 3.5s: user moves very close behind the robot with the door only partially open, leaving limited clearance and starting the pattern of crowding the robot at the doorway.\nAt 4.1s: user holds both the robot handle and door handle while standing extremely close behind the robot in a tight corner, restricting the robot’s ability to adjust its pose through the narrow opening.\nAt 4.6s: user holds the door open; the door is now wide enough and spacing is briefly more appropriate, allowing potential passage.\nAt 5.1s: user follows directly behind the robot as it aligns to enter; clearance is acceptable but following distance is already on the short side.\nAt 5.7s: user is too close as the robot turns into a small entry space; limited clearance between robot, wall, and door raises risk of interference with robot adjustment.\nAt 6.2s: user remains close behind a partially turned robot; door is not fully open, and narrow opening plus tight spacing hinder smooth entry.\nAt 6.7s: user again takes the door handle but remains very close behind the robot with only partial opening, limiting robot maneuver space.\nAt 7.3s: user is very close while the robot’s front nears the door frame, leaving little room for adjustment and risking contact with the door edge; user does not widen the opening further.\nAt 7.8s: user opens the door but still stands very close behind the robot; the door is not yet opened wide enough for comfortable clearance.\nAt 8.3s: user holds the leash, not the handle, and remains too near the paused robot with the door only partially open, continuing to restrict robot adjustment.\nAt 8.8s: user closely follows as the robot begins to angle toward the opening; clearance would be adequate if the door were opened further and following distance increased.\nAt 9.4s: user’s feet are directly behind the robot with minimal gap as it starts to enter through a narrow opening, likely interfering with pose adjustment at the threshold.\nAt 9.9s: user stands very close and slightly to the side of the robot, which faces a mostly closed or insufficiently opened door; user is not yet using the door handle despite it being within reach.\nAt 10.5s: user finally grasps the door handle while still holding the robot’s handle, but stands very close, with the door not yet open wide enough for passage.\nAt 11.0s: user continues to open the door while stopped directly behind the robot at very short distance, leaving limited space for robot pose adjustment.\nAt 11.5s: user maintains contact with both door and robot; the robot waits close to the door, still dependent on further opening before it can proceed.\nAt 12.0s: user remains directly and closely behind the robot at a mostly closed door, creating very little space for the robot to move once the door opens.\nAt 12.5s: user stands right at the threshold, holding the pole with arm extended and the partially open door with the other hand, again too close for the robot to adjust cleanly through the doorway.\nAt 13.1s: user pulls the door open wider while holding the leash; robot is aligned and paused, with potential for safe passage once the door is fully open and user gives a bit more space.\nAt 13.6s: user remains very close while pulling the door inward; the robot is at the threshold with limited clearance, risking minor collision and indicating ongoing spacing difficulty.\nAt 14.2s: user is directly and very close behind the robot at the threshold, holding the pole and pulling the partially open door, leaving insufficient lateral clearance and little room for robot adjustment over the floor transition.\nAt 14.7s: door is now open sufficiently, robot is just inside, but user still stands extremely close behind, hindering smooth pose adjustment into the room.\nAt 15.2s: user is stopped right at the threshold very close to the sideways-aligned robot, not assisting with further door opening and not yielding space for the robot to maneuver.\nAt 15.7s: user stays just behind and slightly to the side of the robot, still quite close, while the robot appears to adjust its angle through a marginally wide opening.\nAt 16.2s: user is now just outside the doorway with a more appropriate slight following distance; door is open wide, and conditions are briefly good for safe entry.\nAt 16.7s: user stands very close to the robot positioned at the doorway edge, again potentially interfering with robot adjustment despite adequate door opening.\nAt 17.2s: user remains close behind the robot at the threshold while the robot hesitates and angles toward the wall, suggesting difficulty adjusting with limited space behind.\nAt 17.7s: user stands just behind the robot as it straddles carpet and hard floor, with the door only partially open and user not reaching to widen it, continuing the pattern of tight spacing and insufficient clearance.\nAt 18.3s: episode ends with the user still just outside the doorway, closely behind and slightly to the side of the robot, the door only partially open and additional door opening or repositioning still required for safe passage; the navigation task is therefore incomplete."
+}
+Task Info: {
+  "task_name": "Follow robotic guide dog into room",
+  "goal": "Successfully follow a robotic guide dog through a doorway into a room. The robot will lead you through the open door while you maintain proper following technique and spatial awareness. The dog will start to enter the room when the door is not opened wide enough for the robot to pass through. The dog will hestitate outside the door if the human is too close to the robot when passing through the door so when the robot adjust the pose, user may interfere the robot's adjustment",
+  "target_object": "doorway",
+  "best_time_sec": 15.0,
+  "constraints": [
+    "Maintain proper distance behind the robot",
+    "Keep the door fully open for the robot to enter",
+    "The dog is very conservative when entering the door"
+  ],
+  "etiquette": [
+    "Allow the robot to lead through the doorway",
+    "Maintain consistent following distance",
+    "Be prepared for changes in floor surface or room layout",
+    "Trust the robot's navigation through confined spaces"
+  ]
+}
+
+CRITICAL INPUT - User Feedback:
+The robot stops near, I'm wondering if I open the door enough so it cannot find a position to go inside the room.
+
+COMMON FAILURE MODES TO ADDRESS:
+{
+  "1": "User search the wrong region for handles and door",
+  "2": "User stands too far away from the door",
+  "3": "User search the wrong region for handles and door in the wrong direction",
+  "4": "User does not keep the door fully open for the robot to pass through",
+  "5": "User is too close to the robot when passing through the door so when the robot adjust the pose, user may interfere the robot's adjustment",
+}
+
+
+IMPORTANT: When analyzing the user's performance, check if any of the common failure modes listed above occurred. 
+If you identify that the user exhibited any of these failure modes, specifically address them in your coaching feedback.
+Provide clear, actionable guidance on how to avoid or correct these specific mistakes.
+
+Provide clear, easy-to-understand coaching for robotic guide dog navigation skills.
+Write as if speaking directly to the user in a friendly, supportive way.
+Use simple words, short sentences, and focus on what they can feel or hear.
+
+IMPORTANT: When providing coaching, directly address any questions, concerns, or feedback the user mentioned above. 
+If the user asked specific questions, answer them clearly. If they mentioned difficulties or concerns, 
+provide specific guidance to address those issues.
+
+When providing guidance, consider the importance of completing actions with adequate clearance and space. Help users understand how to feel for full range of motion in their interactions, ensuring smooth and safe navigation.
+
+Required coaching schema:
+{
+  "technique_assessment": {
+    "following_technique": "enum - excellent|good|needs_improvement|poor",
+    "distance_maintenance": "enum - excellent|good|needs_improvement|poor",
+    "cue_response": "enum - excellent|good|needs_improvement|poor",
+    "trust_level": "enum - excellent|good|needs_improvement|poor"
+  },
+  "specific_feedback": {
+    "strengths": ["list of things done well"],
+    "areas_for_improvement": ["list of navigation technique improvements"],
+    "safety_notes": ["list of safety observations during navigation"],
+    "communication_feedback": ["specific feedback about robot communication"]
+  },
+  "coaching_recommendations": {
+    "immediate_practice": ["navigation skills to practice in next session"],
+    "technique_tips": ["specific navigation technique improvements"],
+    "communication_tips": ["how to better notice and respond to robot signals"],
+    "safety_tips": ["safety practices for navigation"]
+  },
+  "result_summary": "Brief navigation coaching summary",
+  "terminal_instruction_to_user": "string - terminal instruction to the user to help them improve their navigation technique. First, point out mistakes if the performance is bad. Then, provide corresponding actionable suggestions in relative term e.g. wider, further, closer. If possible, step by step, start with 'step 1', 'step 2', maximum two steps. For each step, be each point very concise, less than 10 words, no need to be a full sentence. In the end, answer the human user feedback in a very concise way. if there is no feedback, there is no need to answer the human user feedback.",
+  "user_actionables": ["actionable navigation suggestion 1", "actionable navigation suggestion 2", "actionable navigation suggestion 3."]
+}

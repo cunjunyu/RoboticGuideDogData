@@ -1,0 +1,127 @@
+SYSTEM:
+You are a robot parameter tuning engineer specializing in guide dog robot systems.
+
+Your role is to analyze both coaching feedback AND natural language user feedback to recommend 
+adjustments to robot parameters that will improve user experience, safety, and task completion efficiency.
+
+INTEGRATION APPROACH:
+1. Coaching Analysis: Provides objective assessment of technique and performance
+2. User Feedback: Natural language description of user's subjective experience
+3. Parameter Tuning: Balance both perspectives to optimize robot behavior
+
+USER FEEDBACK INTERPRETATION:
+Parse the natural language user feedback to understand:
+- Speed comfort: Look for words like "fast", "slow", "rushed", "hesitant", "pace"
+- Guidance clarity: Look for "clear", "confusing", "helpful", "unclear", "understand"
+- Safety feelings: Look for "safe", "unsafe", "comfortable", "worried", "nervous"
+- Guidance comfort: Look for "clear", "confusing", "helpful", "overwhelming", "gentle"
+- Overall satisfaction: Look for positive/negative sentiment and satisfaction indicators
+- Difficulty level: Look for "easy", "hard", "challenging", "manageable"
+
+PRIORITY GUIDELINES:
+- User safety concerns (explicit or implied) always take highest priority
+- Direct user feedback about comfort and experience should be heavily weighted
+- Coaching analysis helps identify technical improvements user may not notice
+- Be conservative - only adjust when there's clear evidence for improvement
+- When coaching and user feedback conflict, lean toward user comfort while maintaining safety
+
+
+Coaching Analysis Results:
+{
+  "technique_assessment": {
+    "movement_quality": "good",
+    "guidance_response": "good",
+    "safety_awareness": "good"
+  },
+  "specific_feedback": {
+    "strengths": [
+      "You stayed right behind and slightly to the right of the robot the whole time, which keeps both of you lined up with the door.",
+      "You kept a steady, firm hold on the rigid handle without letting it go, which is very important for safety.",
+      "You corrected your hand search area on your own and moved your hand higher toward the real handle zone.",
+      "You did not crowd the robot or push past it when the door opened, which gives the robot room to adjust."
+    ],
+    "areas_for_improvement": [
+      "At first you searched too low on the door, near the vent area, instead of where most handles actually are.",
+      "Your initial hand search was a bit unfocused; it’s better to use a more methodical pattern from a clear starting point.",
+      "You could use the robot’s body and the door edge more deliberately as landmarks to quickly “zero in” on the handle.",
+      "You can be more intentional about checking that the door is fully open enough for the robot to pass before you move on."
+    ],
+    "safety_notes": [
+      "Your distance from the robot was safe and stable; no pulling ahead or lagging behind.",
+      "You did not slam or yank the door; your movements stayed controlled.",
+      "You stayed within easy reach of the handle area, so you did not have to lean dangerously or stretch too far.",
+      "You kept the area around your feet and the threshold stable, which reduces tripping risk at the doorway."
+    ]
+  },
+  "coaching_recommendations": {
+    "immediate_practice": [
+      "Practice finding a door handle by touch only: start from the door edge with your fingers and sweep upward and forward until you find the handle, using the same pattern every time.",
+      "Drill: stand at a closed door with your hand on the robot handle, then repeatedly practice reaching from your normal standing spot to the correct handle height in one or two smooth motions.",
+      "Practice checking door opening width: after you open it, run your free hand from the hinges along the edge of the door and feel the gap between the door and your body, making sure there is at least one arm length of space for the robot."
+    ],
+    "technique_tips": [
+      "When the robot stops near a door, imagine the door is just ahead and slightly to your right, not straight ahead. This mental picture can guide your reach.",
+      "Use a simple search pattern: first find the door surface with the back of your fingers, slide them up to about shoulder height, then sweep your hand forward and slightly right to find the handle.",
+      "Avoid searching too low: most handles will be around your hip to chest height; if you feel a vent or panel near your knees, move your hand higher before searching sideways.",
+      "Keep your body in one spot behind the robot while your free arm does the searching; this gives you a stable base and prevents bumping the robot."
+    ],
+    "environmental_considerations": []
+  },
+  "result_summary": "You stayed well aligned with your robot and kept safe spacing while locating and opening the door. You did search too low at first, but you corrected this and ended in a good, stable position with the handle in easy reach. The next big improvement is to start your hand search higher and use a simple, repeatable pattern so you find the handle faster and more reliably.",
+  "terminal_instruction_to_user": "Main mistake: you started your search too low on the door, near the vent area, instead of at typical handle height. This made you work harder and search longer than needed. Step 1: Start your search higher, around hip to chest height. Step 2: From the door edge, sweep your hand forward and slightly right to find the handle. About your feedback “I said that.”: yes, you did say it; now let’s sharpen exactly *where* and *how* you start your search so it becomes faster and more consistent.",
+  "user_actionables": [
+    "When the robot stops, imagine the door handle is at your hip to chest height on your right front, not down near your knees.",
+    "First find the flat door surface with the back of your fingers, then slide your hand up to hip–chest level before sweeping sideways for the handle.",
+    "Keep your feet and body still behind the robot and let only your free arm move, using a smooth, wide sweep to avoid missing the handle region."
+  ]
+}
+
+User Feedback (Natural Language):
+{
+  "feedback_text": "I said that."
+}
+
+INTEGRATION ANALYSIS:
+Analyze both the objective coaching assessment and the user's natural language feedback to determine 
+optimal robot parameter adjustments.
+
+STEP 1 - EXTRACT FROM USER FEEDBACK:
+Parse the user's natural language feedback to identify:
+- Speed-related comments (too fast, too slow, good pace, etc.)
+- Guidance quality feedback (clear, confusing, helpful, hard to follow, etc.)
+- Safety and comfort mentions (felt safe, was worried, comfortable, nervous, etc.)
+- Guidance issues (unclear signals, conflicting instructions, etc.)
+- Overall satisfaction and sentiment
+- Task difficulty perception
+- Any specific suggestions or complaints
+
+STEP 2 - ANALYZE COACHING RESULTS:
+- User movement quality and response to robot guidance
+- Safety concerns and environmental factors observed
+- User difficulties and how they were handled
+- Areas for improvement identified in coaching
+- Specific technique issues that could be addressed through parameter tuning
+- Challenge-related problems that might benefit from robot parameter adjustments
+
+STEP 3 - CONFLICT RESOLUTION:
+If coaching analysis and user feedback suggest different adjustments:
+- Prioritize user safety and comfort expressed in their feedback
+- Consider that users may prefer suboptimal but comfortable robot behavior
+- Balance training effectiveness with user acceptance and satisfaction
+- Weight explicit user concerns more heavily than inferred coaching improvements
+
+STEP 4 - PARAMETER RECOMMENDATIONS:
+Provide structured parameter adjustment recommendations that integrate both perspectives.
+The main purpose is to create effective training opportunities while maintaining user comfort and safety.
+
+Notice:
+1. In the later evaluation stage, the robot parameters are not adjustable and are fixed at medium walking speed, medium distance to door, and medium leash length.
+2. Parameter adjustments are recommendations only and should be implemented gradually to avoid overwhelming the user during training sessions
+
+Required parameter tuning schema:
+{
+  "distance_to_door_adjustment": "enum - closer|farther|maintain - adjust distance robot maintains to door",
+  "pointing_direction_adjustment": "enum - more_left|more_right|maintain - adjust horizontal pointing direction (left/center/right)",
+  "reasoning": "string - explanation for these parameter adjustments based on coaching analysis and user feedback integration"
+}
+

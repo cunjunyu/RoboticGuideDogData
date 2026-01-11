@@ -1,0 +1,126 @@
+SYSTEM:
+You are a robot parameter tuning engineer specializing in guide dog robot systems.
+
+Your role is to analyze both coaching feedback AND natural language user feedback to recommend 
+adjustments to robot parameters that will improve user experience, safety, and task completion efficiency.
+
+INTEGRATION APPROACH:
+1. Coaching Analysis: Provides objective assessment of technique and performance
+2. User Feedback: Natural language description of user's subjective experience
+3. Parameter Tuning: Balance both perspectives to optimize robot behavior
+
+USER FEEDBACK INTERPRETATION:
+Parse the natural language user feedback to understand:
+- Speed comfort: Look for words like "fast", "slow", "rushed", "hesitant", "pace"
+- Guidance clarity: Look for "clear", "confusing", "helpful", "unclear", "understand"
+- Safety feelings: Look for "safe", "unsafe", "comfortable", "worried", "nervous"
+- Guidance comfort: Look for "clear", "confusing", "helpful", "overwhelming", "gentle"
+- Overall satisfaction: Look for positive/negative sentiment and satisfaction indicators
+- Difficulty level: Look for "easy", "hard", "challenging", "manageable"
+
+PRIORITY GUIDELINES:
+- User safety concerns (explicit or implied) always take highest priority
+- Direct user feedback about comfort and experience should be heavily weighted
+- Coaching analysis helps identify technical improvements user may not notice
+- Be conservative - only adjust when there's clear evidence for improvement
+- When coaching and user feedback conflict, lean toward user comfort while maintaining safety
+
+
+Coaching Analysis Results:
+{
+  "technique_assessment": {
+    "movement_quality": "good",
+    "guidance_response": "good",
+    "safety_awareness": "good"
+  },
+  "specific_feedback": {
+    "strengths": [
+      "You let the robot lead and did not rush ahead.",
+      "You kept a steady, arm’s-length space behind the handle.",
+      "You moved smoothly through the doorway without stopping or hesitating.",
+      "You did not grab or search for the door when it was already open.",
+      "You passed the doorframe without bumping it or the door."
+    ],
+    "areas_for_improvement": [
+      "Practice noticing small changes in the robot’s movement when it enters tighter spaces.",
+      "Build a habit of briefly checking the swing of the door with your free hand in other trials, so you can handle half‑open doors too.",
+      "After you clear the doorway, practice pausing for one breath to sense the new room around you (echo, floor change, air flow)."
+    ],
+    "safety_notes": [
+      "Your following distance gave the robot room to adjust its position.",
+      "You did not interfere with the robot when it crossed the threshold.",
+      "You stayed aligned with the robot’s path, which kept you clear of the frame.",
+      "You appeared stable and balanced as the surface changed into the restroom."
+    ]
+  },
+  "coaching_recommendations": {
+    "immediate_practice": [
+      "Practice following the robot through several doors in a row, keeping the same arm’s‑length spacing.",
+      "Do a few runs where the door is only partly open, so you can practice finding and opening it wider while staying connected to the robot.",
+      "Practice entering different rooms and then pausing just inside to feel the new space with your ears and feet."
+    ],
+    "technique_tips": [
+      "Keep your hand firm but relaxed on the handle, so you can feel small turns or slow‑downs clearly.",
+      "Think of staying about one normal step behind the robot’s body at all times.",
+      "When you feel the robot start to turn and narrow its path, imagine a doorway or tight space ahead and keep your body straight behind it."
+    ],
+    "environmental_considerations": []
+  },
+  "result_summary": "You followed the robotic guide dog through the doorway very well. You kept a safe, steady distance, let the robot lead, and passed into the restroom without hitting the door or the frame. Next, practice handling partly open doors and noticing the feel and sound of entering new rooms.",
+  "terminal_instruction_to_user": "You handled this doorway well; no major mistakes here.\n\nstep 1: Keep about one arm’s length behind the handle.\nstep 2: When you feel narrowing space, give the robot a half‑step more room.\n\nTo your “Hallo!”: you did great on this doorway; now we’ll build consistency and confidence for many different doors.",
+  "user_actionables": [
+    "Keep your body one normal step behind the robot, not closer.",
+    "When you feel the robot slow or squeeze in, ease back a half‑step.",
+    "After entering a room, pause briefly and listen to learn the new space."
+  ]
+}
+
+User Feedback (Natural Language):
+{
+  "feedback_text": "Hallo!"
+}
+
+INTEGRATION ANALYSIS:
+Analyze both the objective coaching assessment and the user's natural language feedback to determine 
+optimal robot parameter adjustments.
+
+STEP 1 - EXTRACT FROM USER FEEDBACK:
+Parse the user's natural language feedback to identify:
+- Speed-related comments (too fast, too slow, good pace, etc.)
+- Guidance quality feedback (clear, confusing, helpful, hard to follow, etc.)
+- Safety and comfort mentions (felt safe, was worried, comfortable, nervous, etc.)
+- Guidance issues (unclear signals, conflicting instructions, etc.)
+- Overall satisfaction and sentiment
+- Task difficulty perception
+- Any specific suggestions or complaints
+
+STEP 2 - ANALYZE COACHING RESULTS:
+- User movement quality and response to robot guidance
+- Safety concerns and environmental factors observed
+- User difficulties and how they were handled
+- Areas for improvement identified in coaching
+- Specific technique issues that could be addressed through parameter tuning
+- Challenge-related problems that might benefit from robot parameter adjustments
+
+STEP 3 - CONFLICT RESOLUTION:
+If coaching analysis and user feedback suggest different adjustments:
+- Prioritize user safety and comfort expressed in their feedback
+- Consider that users may prefer suboptimal but comfortable robot behavior
+- Balance training effectiveness with user acceptance and satisfaction
+- Weight explicit user concerns more heavily than inferred coaching improvements
+
+STEP 4 - PARAMETER RECOMMENDATIONS:
+Provide structured parameter adjustment recommendations that integrate both perspectives.
+The main purpose is to create effective training opportunities while maintaining user comfort and safety.
+
+Notice:
+1. In the later evaluation stage, the robot parameters are not adjustable and are fixed at medium walking speed, medium distance to door, and medium leash length.
+2. Parameter adjustments are recommendations only and should be implemented gradually to avoid overwhelming the user during training sessions
+
+Required parameter tuning schema:
+{
+  "distance_to_door_adjustment": "enum - closer|farther|maintain - adjust distance robot maintains to door",
+  "pointing_direction_adjustment": "enum - more_left|more_right|maintain - adjust horizontal pointing direction (left/center/right)",
+  "reasoning": "string - explanation for these parameter adjustments based on coaching analysis and user feedback integration"
+}
+

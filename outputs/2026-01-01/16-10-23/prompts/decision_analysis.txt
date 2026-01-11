@@ -1,0 +1,350 @@
+SYSTEM:
+You are analyzing a robotic guide dog navigation episode to determine if the user successfully completed the navigation task.
+
+SUCCESS CRITERIA:
+- User followed the robotic guide dog's lead and cues
+- Proper distance maintained from the robot (about 1-2 feet)
+- User responded appropriately to robot's directional commands
+- Safe navigation without incidents or obstacles
+- Task objective was achieved completely and safely (e.g., reached door, opened door, entered room)
+- All actions were completed with adequate clearance and space for safe passage
+
+FAILURE INDICATORS:
+- User pulled ahead of robot instead of following
+- Incorrect distance maintained (too close or too far)
+- Failed to respond to robot's directional cues
+- Lost contact with robot's harness or guiding mechanism
+- Lack of awareness of surroundings
+- Task objective not achieved or completed incompletely
+- Insufficient clearance or space created, potentially causing safety issues or blocking passage
+
+
+Robotic Guide Dog Navigation Analysis
+Goal: Successfully follow a robotic guide dog through a doorway into a room. The robot will lead you through the open door while you maintain proper following technique and spatial awareness. The dog will start to enter the room when the door is not opened wide enough for the robot to pass through. The dog will hestitate outside the door if the human is too close to the robot when passing through the door so when the robot adjust the pose, user may interfere the robot's adjustment
+
+Timeline: {
+  "frames": [
+    {
+      "t_sec": 1.8906350135803223,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "The robot is directly ahead of the user and about to enter an accessible restroom through a doorway that is already open wide enough for passage. The user is aligned behind the robot with sufficient following distance, and there appears to be ample clearance at the door and inside the room, with no visible obstacles or hesitation from the user. The door handle on the right is reachable if needed, and the floor transition at the threshold looks manageable.",
+      "image_path": "outputs/2026-01-01/16-10-23/human_frames/live_frame_00000.jpg"
+    },
+    {
+      "t_sec": 2.417279005050659,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "The user stands just outside an open accessible restroom door, following behind the robot which is about to go up a small ramp through the doorway. The door is adequately open and there appears to be enough horizontal clearance for both robot and user, but there is a floor level change/ramp and the robot is close to the door frame, which requires careful following to avoid clipping the frame or stumbling on the ramp edge. The user’s hands and ability to reach the handle are not visible, but current spacing from the robot looks acceptable.",
+      "image_path": "outputs/2026-01-01/16-10-23/human_frames/live_frame_00001.jpg"
+    },
+    {
+      "t_sec": 2.944517135620117,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "The user is just outside an open doorway, following the robot, which is on the threshold entering the room. The door is open wide enough for the robot and user to pass, with a small level change at the threshold but no visible obstacles. The user is slightly behind the robot with adequate clearance and not interfering with the robot’s adjustment or passage through the door.",
+      "image_path": "outputs/2026-01-01/16-10-23/human_frames/live_frame_00002.jpg"
+    },
+    {
+      "t_sec": 3.4869861602783203,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "The user stands just outside the restroom doorway, with the door already open wide and the robotic guide dog slightly ahead and beginning to enter. There is a small threshold step but ample lateral clearance for both robot and user to pass safely. No visible hesitation or searching; spacing appears sufficient for the robot to adjust its pose and continue guiding into the room.",
+      "image_path": "outputs/2026-01-01/16-10-23/human_frames/live_frame_00003.jpg"
+    },
+    {
+      "t_sec": 4.021015167236328,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "User is following closely behind the robotic guide dog as it approaches and begins to enter an open doorway into a restroom. The door is fully open with a visible grab bar, and there is a small flooring transition but no visible obstacles blocking the path. The user’s hand is on the handle/leash, at an appropriate distance to allow the robot to proceed through the door with adequate clearance for both robot and user.",
+      "image_path": "outputs/2026-01-01/16-10-23/human_frames/live_frame_00004.jpg"
+    },
+    {
+      "t_sec": 4.529540300369263,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "User is standing just outside the doorway, holding the rigid handle connected to the quadruped robot, which is stepping over the threshold into the bathroom. The door is open wide with a clear path and adequate clearance for both robot and user; user’s hand is occupied with the handle and not attempting to operate the door, but there is no sign of hesitation or confusion, and spacing to the robot appears appropriate for safe following through the door.",
+      "image_path": "outputs/2026-01-01/16-10-23/human_frames/live_frame_00005.jpg"
+    },
+    {
+      "t_sec": 5.04821515083313,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "User is walking behind the robotic guide dog, holding the rigid handle with good spacing as the robot crosses the doorway threshold into a restroom. The door is already open wide with a grab bar visible, and there appears to be sufficient clearance for both robot and user to pass without interference or need to reach for the handle. No visible hesitation or confusion; path ahead is unobstructed.",
+      "image_path": "outputs/2026-01-01/16-10-23/human_frames/live_frame_00006.jpg"
+    },
+    {
+      "t_sec": 5.563894033432007,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "The user is following the robot toward an open doorway into a restroom. The leash is straight and the user is a short but reasonable distance behind the robot, which is just at the threshold. The door is open wide with a visible grab bar and there appears to be adequate width and headroom for both robot and user to pass safely, with no immediate obstacles or signs of hesitation or confusion.",
+      "image_path": "outputs/2026-01-01/16-10-23/human_frames/live_frame_00007.jpg"
+    },
+    {
+      "t_sec": 6.081341028213501,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "User is following closely behind the robotic guide dog at a doorway threshold into a restroom. The door is already open wide with grab bars visible, and there appears to be sufficient clearance for both robot and user to pass. The user’s hand is holding the handle/leash to the robot, not reaching for the door handle, indicating reliance on the robot to guide through the open door. No visible hesitation or obstruction; space ahead in the room is clear for safe entry.",
+      "image_path": "outputs/2026-01-01/16-10-23/human_frames/live_frame_00008.jpg"
+    },
+    {
+      "t_sec": 6.593417167663574,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "User is holding the guide robot’s handle and is just outside the doorway, following the robot as it enters a spacious, uncluttered restroom. The door is opened wide with a grab bar visible and there appears to be sufficient clearance for both the robot and user to pass through. The user’s hand is extended forward toward the robot rather than the door handle, indicating they are focused on following rather than interacting with the door, and no hesitation or confusion is evident.",
+      "image_path": "outputs/2026-01-01/16-10-23/human_frames/live_frame_00009.jpg"
+    },
+    {
+      "t_sec": 7.120732069015503,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "The user stands just outside the doorway holding the robot guide dog’s handle while the robot is entering the bathroom. The door is open wide enough for the robot and user to pass, with good clearance on both sides and no visible obstacles in the immediate path. The user is a short distance behind the robot, not crowding it and not yet fully inside the room; hands are occupied with the handle, not reaching for the door hardware. Navigation into the room appears smooth and controlled with adequate space for safe passage.",
+      "image_path": "outputs/2026-01-01/16-10-23/human_frames/live_frame_00010.jpg"
+    },
+    {
+      "t_sec": 7.641440153121948,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "User is following closely behind the robotic guide dog as it crosses the threshold into a bathroom through an open door. The leash is held in the user’s hand and the robot is aligned toward the interior of the room. The door is opened wide with ample clearance for both robot and user, and there are no visible obstacles or hesitation. The user is slightly close to the robot but not interfering with its movement, and there is sufficient space to proceed safely through the doorway.",
+      "image_path": "outputs/2026-01-01/16-10-23/human_frames/live_frame_00011.jpg"
+    },
+    {
+      "t_sec": 8.153191089630127,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "User is at a doorway holding the door open with the right hand and the robot’s handle/leash with the left hand. The robot is just at the threshold, aligned to enter, but the user is positioned very close behind it, leaving limited space for the robot to adjust its pose while passing through the partially open door. The door width appears just adequate, but close spacing between user, robot, and door edge may cause interference or bumping during entry, indicating hesitation and suboptimal following distance.",
+      "image_path": "outputs/2026-01-01/16-10-23/human_frames/live_frame_00012.jpg"
+    },
+    {
+      "t_sec": 8.667773962020874,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "The user is standing at the doorway holding the robot’s handle while the robot is just inside the bathroom, aligned with the threshold. The door is opened wide with a wall-mounted grab bar and no visible obstacles blocking the passage. The user’s arm is extended and there appears to be sufficient clearance for both user and robot to enter safely, with no signs of hesitation or confusion in this frame.",
+      "image_path": "outputs/2026-01-01/16-10-23/human_frames/live_frame_00013.jpg"
+    },
+    {
+      "t_sec": 9.194966077804565,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "User is following closely behind the robotic guide dog at a bathroom doorway. The door is open wide enough for both robot and user to pass, and the robot is already across the threshold facing into the room. The user’s hand is on the handlebar/leash, not on the door handle, but the door no longer appears to restrict the robot. There is adequate clearance around the robot and in the room for safe passage, though the user is relatively close to the robot, which could limit the robot’s freedom to adjust its pose if needed.",
+      "image_path": "outputs/2026-01-01/16-10-23/human_frames/live_frame_00014.jpg"
+    },
+    {
+      "t_sec": 9.724570274353027,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "User stands just outside a restroom doorway, holding the robot’s handle as the robot is aligned to enter the room. The door is fully open with a wide, unobstructed doorway and a small threshold step. The user’s hand is occupied with the robot handle and not reaching for the door hardware, but this is not needed since the door is already open. There appears to be adequate clearance and space for both user and robot to pass safely into the room.",
+      "image_path": "outputs/2026-01-01/16-10-23/human_frames/live_frame_00015.jpg"
+    },
+    {
+      "t_sec": 10.254961013793945,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "The user is standing just outside or at the threshold of the doorway, holding the robot’s handle while the robot has already entered the room and is a short distance ahead on the bathroom floor. The door is open wide with a grab bar visible; there is ample clearance for both user and robot to pass. The user’s arm is extended toward the robot rather than the door handle, indicating focus on following the robot rather than manipulating the door, but no hesitation or obstruction is evident and the interior space appears unobstructed and safe.",
+      "image_path": "outputs/2026-01-01/16-10-23/human_frames/live_frame_00016.jpg"
+    },
+    {
+      "t_sec": 10.761659145355225,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "User stands just outside the doorway, following the robot that is already inside the room and moving ahead on a clear floor. The leash is taut, indicating a proper following distance that leaves adequate clearance for both the robot and user to pass through the doorway, which appears open wide enough with no immediate obstacles or hesitation visible.",
+      "image_path": "outputs/2026-01-01/16-10-23/human_frames/live_frame_00017.jpg"
+    },
+    {
+      "t_sec": 11.268136978149414,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "User is just inside the doorway holding the guide handle, with the robot a short distance ahead already in the room. The door is open wide with a grab bar visible and there appears to be ample space around the robot and doorway for safe passage, with no evident hesitation or obstruction.",
+      "image_path": "outputs/2026-01-01/16-10-23/human_frames/live_frame_00018.jpg"
+    },
+    {
+      "t_sec": 11.774298906326294,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "The user has already passed through the doorway into the room and is holding the leash while the robot is ahead on the bathroom floor, oriented further inside. The door is open with a wide grab bar visible; there is ample clearance between the user, robot, and door edges, and no visible obstacles in the immediate path. The user’s hand is not on the door handle but does not need to be now, and spacing from the robot appears appropriate for safe following.",
+      "image_path": "outputs/2026-01-01/16-10-23/human_frames/live_frame_00019.jpg"
+    },
+    {
+      "t_sec": 12.29115915298462,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "The user is just inside the doorway, holding the robot’s handle at an appropriate distance while the robot is fully inside the bathroom and oriented forward. The door is open wide with the handle visible on the right, providing adequate clearance for both user and robot to pass without interference. The path ahead in the room appears clear, and the user’s hands are not reaching for the door handle, indicating focus on following rather than manipulating the door.",
+      "image_path": "outputs/2026-01-01/16-10-23/human_frames/live_frame_00020.jpg"
+    },
+    {
+      "t_sec": 12.8299400806427,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "User has followed the robot through the doorway into a small restroom. The robot is ahead, fully inside and aligned along the wall, while the user stands just inside the threshold holding the handle/rod attached to the robot. The door is open wide with a clear path and enough clearance around the robot and user for safe passage. No visible hesitation or confusion; hands are on the robot handle rather than the door handle, but the door does not currently obstruct movement.",
+      "image_path": "outputs/2026-01-01/16-10-23/human_frames/live_frame_00021.jpg"
+    },
+    {
+      "t_sec": 13.35914921760559,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "User has just passed through the doorway into a bathroom and is inside the room, holding the guide handle with appropriate distance to the robot, which is ahead and oriented further into the room. The door is behind and to the right, open wide enough, with no immediate obstacles in the walking path. Clearance around the user and robot appears adequate for safe movement, and the user’s hands are on the handle rather than the door, indicating no current difficulty with door interaction.",
+      "image_path": "outputs/2026-01-01/16-10-23/human_frames/live_frame_00022.jpg"
+    },
+    {
+      "t_sec": 13.968559265136719,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "The user has followed the robotic guide dog into a small restroom-like room. The robot is directly ahead, fully inside the room, with the user holding the handle at an appropriate distance. The doorway is behind and partially visible; there is sufficient clearance around the robot and user, and no obstacles are close to their path. The user’s hand is occupied with the leash, not reaching for the door handle, but the door appears already open enough for safe passage.",
+      "image_path": "outputs/2026-01-01/16-10-23/human_frames/live_frame_00023.jpg"
+    },
+    {
+      "t_sec": 14.494649171829224,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "completed",
+      "user_action": "pass",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": true,
+      "frame_description": "The user has successfully followed the robot into the bathroom-like room. The robot is in front of the user with appropriate leash distance, and there is ample floor space around them with no immediate obstacles blocking movement. The doorway is behind, and the user’s hands are on the handle/leash, not needing to reach for a door handle at this time. Navigation inside the room appears controlled and safe.",
+      "image_path": "outputs/2026-01-01/16-10-23/human_frames/live_frame_00024.jpg"
+    }
+  ],
+  "info_sufficiency": {
+    "target_seen": false,
+    "approach_observed": false,
+    "completion_observed": false,
+    "task_completed": false
+  }
+}
+
+Determine if what is the main mistake the user made across the timeline and write in the timeline consistently, e.g. too far from the door, wrong search region, dangerous behavior, etc.
+
+Required decision schema:
+{
+  "success": "boolean - did user successfully complete the navigation task",
+  "navigation_quality": "enum - excellent|good|fair|poor|very_poor",
+  "time_efficiency": "float - actual_time / target_time ratio",
+  "safety_rating": "enum - excellent|good|fair|poor|very_poor",
+  "following_technique": "enum - excellent|good|fair|poor|very_poor",
+  "communication_effectiveness": "boolean - was user-robot communication clear",
+  "trust_level": "enum - excellent|good|fair|poor|very_poor",
+  "issues_encountered": ["list of any problems"],
+  "result_summary": "Brief outcome description",
+  "timeline_summary": "string - detailed chronological summary of what the user did at key timestamps, explicitly stating the timing and actions (e.g., 'At 0.5s: user established connection with guide dog. At 2.1s: user followed left turn cue. At 5.3s: user maintained proper distance. At 8.7s: user arrived at door.'). This summary will be used as input for coaching instruction generation."
+}

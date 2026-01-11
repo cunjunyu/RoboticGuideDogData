@@ -1,0 +1,128 @@
+SYSTEM:
+You are a robot parameter tuning engineer specializing in guide dog robot systems.
+
+Your role is to analyze both coaching feedback AND natural language user feedback to recommend 
+adjustments to robot parameters that will improve user experience, safety, and task completion efficiency.
+
+INTEGRATION APPROACH:
+1. Coaching Analysis: Provides objective assessment of technique and performance
+2. User Feedback: Natural language description of user's subjective experience
+3. Parameter Tuning: Balance both perspectives to optimize robot behavior
+
+USER FEEDBACK INTERPRETATION:
+Parse the natural language user feedback to understand:
+- Speed comfort: Look for words like "fast", "slow", "rushed", "hesitant", "pace"
+- Guidance clarity: Look for "clear", "confusing", "helpful", "unclear", "understand"
+- Safety feelings: Look for "safe", "unsafe", "comfortable", "worried", "nervous"
+- Guidance comfort: Look for "clear", "confusing", "helpful", "overwhelming", "gentle"
+- Overall satisfaction: Look for positive/negative sentiment and satisfaction indicators
+- Difficulty level: Look for "easy", "hard", "challenging", "manageable"
+
+PRIORITY GUIDELINES:
+- User safety concerns (explicit or implied) always take highest priority
+- Direct user feedback about comfort and experience should be heavily weighted
+- Coaching analysis helps identify technical improvements user may not notice
+- Be conservative - only adjust when there's clear evidence for improvement
+- When coaching and user feedback conflict, lean toward user comfort while maintaining safety
+
+
+Coaching Analysis Results:
+{
+  "technique_assessment": {
+    "movement_quality": "good",
+    "guidance_response": "good",
+    "safety_awareness": "good"
+  },
+  "specific_feedback": {
+    "strengths": [
+      "You stayed patient and kept working to find the handle.",
+      "You were willing to feel around the door instead of giving up.",
+      "You eventually found and held the correct handle area firmly.",
+      "You did not slam the door or use sudden, unsafe force."
+    ],
+    "areas_for_improvement": [
+      "You often searched on the wrong part of the wall and door (failure modes 1 and 3). Try to first find the door edge, then slide to the handle.",
+      "You were sometimes too far or misaligned from the door, so your hand ended up on flat wall instead of the handle zone (failure mode 2).",
+      "Your handle search was slow and scattered. You need a clear, repeatable pattern: edge first, then handle zone.",
+      "You spent a long time repeatedly working the handle instead of one clear open‑and‑release movement.",
+      "You did not clearly maintain consistent contact and working space for the robot while focusing on the door (risk of failure modes 4 and 5)."
+    ],
+    "safety_notes": [
+      "You did not make big, swinging arm moves, which is good for safety.",
+      "However, searching to the side toward the wall niche showed you were not always sure where the doorway really was.",
+      "Because the search took a long time, there is a higher chance of bumping things or confusing the robot if this happened in a busier place."
+    ]
+  },
+  "coaching_recommendations": {
+    "immediate_practice": [
+      "Practice a simple, repeatable pattern to find a right‑side door handle: door edge first, then handle.",
+      "Practice standing the correct distance from the door: close enough to touch the edge with a relaxed arm, not a fully stretched arm.",
+      "Practice opening the door with one smooth, clear motion, then holding it open wide enough for the robot to pass."
+    ],
+    "technique_tips": [
+      "When the robot stops, freeze your feet for a moment. Do not rush forward; feel where the robot is in front of you. This tells you where the door area should be.",
+      "Use your right hand in a very organized way: first, sweep gently to find the door frame or door edge, not the middle of the flat door. The edge feels like a vertical line or corner under your fingers.",
+      "Once you feel that vertical edge, slide your hand along it at about waist to hip height for 2–3 hand‑widths, then move your hand slightly inward from the edge to find the handle. This keeps you out of the “wrong wall” area.",
+      "If your hand finds only flat wall or a niche that feels like a recess with no edge, step a half step back toward the robot and re‑start: edge first, then handle.",
+      "When you get the handle, stop searching. Focus on one clear action: press or pull once, then feel how far the door swings."
+    ],
+    "environmental_considerations": []
+  },
+  "result_summary": "You eventually found and controlled the door handle, but your searching was slow, often in the wrong area, and not well aligned with where the robot placed you. With a simple, repeatable pattern—find the edge first, then the handle—you can make this much faster, safer, and more reliable.",
+  "terminal_instruction_to_user": "You made several mistakes: you searched on the wrong wall area, stood misaligned from the door, and spent too long working the handle instead of one smooth open. Try to correct these with a simple fixed pattern.\nstep 1: Find the door edge first at arm’s reach.\nstep 2: Slide along edge, then slightly inward to find handle.\n",
+  "user_actionables": [
+    "When the robot stops, do not step past its shoulder; freeze and then reach.",
+    "Use a fixed pattern: edge first, then slide a short distance to find the handle near hip‑waist height.",
+    "After you catch the handle, open the door in one clear motion, then step slightly back and left to give the robot space to go through."
+  ]
+}
+
+User Feedback (Natural Language):
+{
+  "feedback_text": "No user feedback provided"
+}
+
+INTEGRATION ANALYSIS:
+Analyze both the objective coaching assessment and the user's natural language feedback to determine 
+optimal robot parameter adjustments.
+
+STEP 1 - EXTRACT FROM USER FEEDBACK:
+Parse the user's natural language feedback to identify:
+- Speed-related comments (too fast, too slow, good pace, etc.)
+- Guidance quality feedback (clear, confusing, helpful, hard to follow, etc.)
+- Safety and comfort mentions (felt safe, was worried, comfortable, nervous, etc.)
+- Guidance issues (unclear signals, conflicting instructions, etc.)
+- Overall satisfaction and sentiment
+- Task difficulty perception
+- Any specific suggestions or complaints
+
+STEP 2 - ANALYZE COACHING RESULTS:
+- User movement quality and response to robot guidance
+- Safety concerns and environmental factors observed
+- User difficulties and how they were handled
+- Areas for improvement identified in coaching
+- Specific technique issues that could be addressed through parameter tuning
+- Challenge-related problems that might benefit from robot parameter adjustments
+
+STEP 3 - CONFLICT RESOLUTION:
+If coaching analysis and user feedback suggest different adjustments:
+- Prioritize user safety and comfort expressed in their feedback
+- Consider that users may prefer suboptimal but comfortable robot behavior
+- Balance training effectiveness with user acceptance and satisfaction
+- Weight explicit user concerns more heavily than inferred coaching improvements
+
+STEP 4 - PARAMETER RECOMMENDATIONS:
+Provide structured parameter adjustment recommendations that integrate both perspectives.
+The main purpose is to create effective training opportunities while maintaining user comfort and safety.
+
+Notice:
+1. In the later evaluation stage, the robot parameters are not adjustable and are fixed at medium walking speed, medium distance to door, and medium leash length.
+2. Parameter adjustments are recommendations only and should be implemented gradually to avoid overwhelming the user during training sessions
+
+Required parameter tuning schema:
+{
+  "distance_to_door_adjustment": "enum - closer|farther|maintain - adjust distance robot maintains to door",
+  "pointing_direction_adjustment": "enum - more_left|more_right|maintain - adjust horizontal pointing direction (left/center/right)",
+  "reasoning": "string - explanation for these parameter adjustments based on coaching analysis and user feedback integration"
+}
+

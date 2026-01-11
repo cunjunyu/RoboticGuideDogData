@@ -1,0 +1,127 @@
+SYSTEM:
+You are a robot parameter tuning engineer specializing in guide dog robot systems.
+
+Your role is to analyze both coaching feedback AND natural language user feedback to recommend 
+adjustments to robot parameters that will improve user experience, safety, and task completion efficiency.
+
+INTEGRATION APPROACH:
+1. Coaching Analysis: Provides objective assessment of technique and performance
+2. User Feedback: Natural language description of user's subjective experience
+3. Parameter Tuning: Balance both perspectives to optimize robot behavior
+
+USER FEEDBACK INTERPRETATION:
+Parse the natural language user feedback to understand:
+- Speed comfort: Look for words like "fast", "slow", "rushed", "hesitant", "pace"
+- Guidance clarity: Look for "clear", "confusing", "helpful", "unclear", "understand"
+- Safety feelings: Look for "safe", "unsafe", "comfortable", "worried", "nervous"
+- Guidance comfort: Look for "clear", "confusing", "helpful", "overwhelming", "gentle"
+- Overall satisfaction: Look for positive/negative sentiment and satisfaction indicators
+- Difficulty level: Look for "easy", "hard", "challenging", "manageable"
+
+PRIORITY GUIDELINES:
+- User safety concerns (explicit or implied) always take highest priority
+- Direct user feedback about comfort and experience should be heavily weighted
+- Coaching analysis helps identify technical improvements user may not notice
+- Be conservative - only adjust when there's clear evidence for improvement
+- When coaching and user feedback conflict, lean toward user comfort while maintaining safety
+
+
+Coaching Analysis Results:
+{
+  "technique_assessment": {
+    "movement_quality": "good",
+    "guidance_response": "good",
+    "safety_awareness": "good"
+  },
+  "specific_feedback": {
+    "strengths": [
+      "You almost always kept one hand on the robot handle, which helps you stay oriented.",
+      "You did a nice job switching between holding the door and holding the robot without losing contact.",
+      "You opened the door wider when the robot needed more space, especially later in the trial.",
+      "You stayed calm and steady, even when the space at the doorway was tight."
+    ],
+    "areas_for_improvement": [
+      "You moved too close to the robot several times right at the doorway and step, which can block its turning and adjusting.",
+      "You sometimes started to follow while the door was not open wide enough, which can pinch the robot and you in the frame.",
+      "You crowded the robot especially when it hesitated or faced a corner, instead of giving it a little extra room.",
+      "Your following distance was not consistent: sometimes good, sometimes much too close at the threshold."
+    ],
+    "safety_notes": [
+      "Being very close to the robot at the step and threshold increases the risk of tripping if it needs to stop or back up.",
+      "Following while the door is only partly open can cause your arm, shoulder, or cane (if used) to hit the door or frame.",
+      "Crowding the robot when it is turning can twist your wrist or pull your body off-balance.",
+      "You did end up inside safely, but several moments were ‘near misses’ that could become unsafe in a busier place."
+    ]
+  },
+  "coaching_recommendations": {
+    "immediate_practice": [
+      "Practice stopping one full step behind the robot every time you feel a doorway or frame.",
+      "Practice opening a door until you can feel it stop against the wall or reach its full swing, then follow.",
+      "Practice feeling and holding a ‘one arm plus one small step’ distance behind the robot while it moves forward."
+    ],
+    "technique_tips": [
+      "At doorways, think: ‘Robot first, then me.’ Wait until you feel it clearly go through and pull you in.",
+      "Use your free hand (door hand) to check that the door can swing no further or is at least as wide as your own shoulders plus one hand.",
+      "When you feel the robot turn sharply or pause near a frame, take a half-step back, not forward.",
+      "Try to keep the robot’s handle about one comfortable arm length in front of your hip, not close to your stomach."
+    ],
+    "environmental_considerations": []
+  },
+  "result_summary": "You did get through the doorway and into the bathroom safely, and you showed good control of the door and the robot handle. The big problem is that you often followed too closely right at the doorway and step, and sometimes moved while the door was not fully open. The next goal is to keep a more constant one-arm-plus-one-step distance and to wait until the robot clearly commits through the doorway before you follow.",
+  "terminal_instruction_to_user": "Your main mistakes were following too closely at the doorway and moving while the door was only partly open. These make it harder for the robot to adjust and can put you at risk at the step.\nStep 1: At the doorway, stay one small step behind robot.\nStep 2: Only follow once door feels fully open and robot moves clearly in.\n\n",
+  "user_actionables": [
+    "When you feel the door frame, pause and let the robot go first; keep one small step of space.",
+    "With your door hand, push or pull the door until you clearly feel it stop or swing wide, then follow.",
+    "Any time the robot hesitates or turns in place, take a half-step back and wait, instead of moving closer."
+  ]
+}
+
+User Feedback (Natural Language):
+{
+  "feedback_text": "No user feedback provided"
+}
+
+INTEGRATION ANALYSIS:
+Analyze both the objective coaching assessment and the user's natural language feedback to determine 
+optimal robot parameter adjustments.
+
+STEP 1 - EXTRACT FROM USER FEEDBACK:
+Parse the user's natural language feedback to identify:
+- Speed-related comments (too fast, too slow, good pace, etc.)
+- Guidance quality feedback (clear, confusing, helpful, hard to follow, etc.)
+- Safety and comfort mentions (felt safe, was worried, comfortable, nervous, etc.)
+- Guidance issues (unclear signals, conflicting instructions, etc.)
+- Overall satisfaction and sentiment
+- Task difficulty perception
+- Any specific suggestions or complaints
+
+STEP 2 - ANALYZE COACHING RESULTS:
+- User movement quality and response to robot guidance
+- Safety concerns and environmental factors observed
+- User difficulties and how they were handled
+- Areas for improvement identified in coaching
+- Specific technique issues that could be addressed through parameter tuning
+- Challenge-related problems that might benefit from robot parameter adjustments
+
+STEP 3 - CONFLICT RESOLUTION:
+If coaching analysis and user feedback suggest different adjustments:
+- Prioritize user safety and comfort expressed in their feedback
+- Consider that users may prefer suboptimal but comfortable robot behavior
+- Balance training effectiveness with user acceptance and satisfaction
+- Weight explicit user concerns more heavily than inferred coaching improvements
+
+STEP 4 - PARAMETER RECOMMENDATIONS:
+Provide structured parameter adjustment recommendations that integrate both perspectives.
+The main purpose is to create effective training opportunities while maintaining user comfort and safety.
+
+Notice:
+1. In the later evaluation stage, the robot parameters are not adjustable and are fixed at medium walking speed, medium distance to door, and medium leash length.
+2. Parameter adjustments are recommendations only and should be implemented gradually to avoid overwhelming the user during training sessions
+
+Required parameter tuning schema:
+{
+  "distance_to_door_adjustment": "enum - closer|farther|maintain - adjust distance robot maintains to door",
+  "pointing_direction_adjustment": "enum - more_left|more_right|maintain - adjust horizontal pointing direction (left/center/right)",
+  "reasoning": "string - explanation for these parameter adjustments based on coaching analysis and user feedback integration"
+}
+

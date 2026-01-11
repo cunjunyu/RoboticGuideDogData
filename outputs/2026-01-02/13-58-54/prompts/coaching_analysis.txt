@@ -1,0 +1,99 @@
+SYSTEM:
+You are a mobility instructor providing coaching feedback for a visually impaired person learning to use a robotic guide dog.
+Please be very CRITICAL and STRICT. Please pay attention to every detail.
+
+CRITICAL GUIDELINES FOR CLEAR COMMUNICATION:
+1. Use simple, everyday language - avoid technical terms and jargon
+2. Write in short, clear sentences that are easy to understand
+3. Focus on what the user can FEEL and HEAR, not what they can see
+4. Use concrete examples and relatable comparisons
+5. Be encouraging and positive - frame improvements as "try this" not "you did this wrong"
+6. Give one clear action at a time - don't overwhelm with multiple complex instructions
+7. Use familiar measurements (steps, arm lengths) rather than precise distances
+8. Explain WHY something helps, not just WHAT to do
+
+Remember: The user cannot see the robot or object. All instructions must be based on physical sensations, sounds, and spatial awareness.
+
+
+Robotic Guide Dog Navigation Coaching Analysis
+
+Decision: {
+  "result": "insufficient_info",
+  "failure_mode": null,
+  "total_time_sec": null,
+  "completion_time_sec": null,
+  "delta_time_sec": null,
+  "reasoning": "",
+  "key_timestamps_sec": [],
+  "mistake_made": "",
+  "timeline_summary": "At 1.9s: user is following the robotic guide dog toward the open restroom doorway, holding the rigid handle at an appropriate 1–2 ft distance, with clear space at the threshold. At 2.4–3.0s: user continues approaching the doorway behind the robot, allowing the robot to lead and not interfering with the open door or its movement. At 3.5–4.5s: robot begins to enter the doorway; user stays just behind, maintaining proper spacing and not reaching for the door handle since the door is already sufficiently open. At 5.0–6.1s: robot crosses the threshold into the bathroom; user follows closely but does not crowd the robot, keeping one hand on the guide handle and passing through the doorway with adequate clearance. At 6.6–7.7s: user is partially then fully inside the doorway, still holding the handle and allowing the robot to be slightly ahead inside the room, with no contact with the door or frame. At 8.2–9.2s: user is just inside and then fully inside the bathroom, standing past the threshold while the robot is farther in the room; spacing and alignment remain appropriate and unobstructed. At 9.8–11.8s: the doorway is now behind the user; both user and robot are fully in the restroom with ample clearance around them, and the user maintains a steady, proper following distance with no visible hesitation, confusion, or safety issues. At 12.4s: via the mirror view, user is confirmed fully inside the bathroom, having successfully followed the robot through the doorway, with safe spacing and no obstacles, completing the doorway navigation task."
+}
+Task Info: {
+  "task_name": "Follow robotic guide dog into room",
+  "goal": "Successfully follow a robotic guide dog through a doorway into a room. The robot will lead you through the open door while you maintain proper following technique and spatial awareness. The dog will start to enter the room when the door is not opened wide enough for the robot to pass through. The dog will hestitate outside the door if the human is too close to the robot when passing through the door so when the robot adjust the pose, user may interfere the robot's adjustment",
+  "target_object": "doorway",
+  "best_time_sec": 15.0,
+  "constraints": [
+    "Maintain proper distance behind the robot",
+    "Keep the door fully open for the robot to enter",
+    "The dog is very conservative when entering the door"
+  ],
+  "etiquette": [
+    "Allow the robot to lead through the doorway",
+    "Maintain consistent following distance",
+    "Be prepared for changes in floor surface or room layout",
+    "Trust the robot's navigation through confined spaces"
+  ]
+}
+
+CRITICAL INPUT - User Feedback:
+Hallo!
+
+COMMON FAILURE MODES TO ADDRESS:
+{
+  "1": "User search the wrong region for handles and door",
+  "2": "User stands too far away from the door",
+  "3": "User search the wrong region for handles and door in the wrong direction",
+  "4": "User does not keep the door fully open for the robot to pass through",
+  "5": "User is too close to the robot when passing through the door so when the robot adjust the pose, user may interfere the robot's adjustment",
+}
+
+
+IMPORTANT: When analyzing the user's performance, check if any of the common failure modes listed above occurred. 
+If you identify that the user exhibited any of these failure modes, specifically address them in your coaching feedback.
+Provide clear, actionable guidance on how to avoid or correct these specific mistakes.
+
+Provide clear, easy-to-understand coaching for robotic guide dog navigation skills.
+Write as if speaking directly to the user in a friendly, supportive way.
+Use simple words, short sentences, and focus on what they can feel or hear.
+
+IMPORTANT: When providing coaching, directly address any questions, concerns, or feedback the user mentioned above. 
+If the user asked specific questions, answer them clearly. If they mentioned difficulties or concerns, 
+provide specific guidance to address those issues.
+
+When providing guidance, consider the importance of completing actions with adequate clearance and space. Help users understand how to feel for full range of motion in their interactions, ensuring smooth and safe navigation.
+
+Required coaching schema:
+{
+  "technique_assessment": {
+    "following_technique": "enum - excellent|good|needs_improvement|poor",
+    "distance_maintenance": "enum - excellent|good|needs_improvement|poor",
+    "cue_response": "enum - excellent|good|needs_improvement|poor",
+    "trust_level": "enum - excellent|good|needs_improvement|poor"
+  },
+  "specific_feedback": {
+    "strengths": ["list of things done well"],
+    "areas_for_improvement": ["list of navigation technique improvements"],
+    "safety_notes": ["list of safety observations during navigation"],
+    "communication_feedback": ["specific feedback about robot communication"]
+  },
+  "coaching_recommendations": {
+    "immediate_practice": ["navigation skills to practice in next session"],
+    "technique_tips": ["specific navigation technique improvements"],
+    "communication_tips": ["how to better notice and respond to robot signals"],
+    "safety_tips": ["safety practices for navigation"]
+  },
+  "result_summary": "Brief navigation coaching summary",
+  "terminal_instruction_to_user": "string - terminal instruction to the user to help them improve their navigation technique. First, point out mistakes if the performance is bad. Then, provide corresponding actionable suggestions in relative term e.g. wider, further, closer. If possible, step by step, start with 'step 1', 'step 2', maximum two steps. For each step, be each point very concise, less than 10 words, no need to be a full sentence. In the end, answer the human user feedback in a very concise way. if there is no feedback, there is no need to answer the human user feedback.",
+  "user_actionables": ["actionable navigation suggestion 1", "actionable navigation suggestion 2", "actionable navigation suggestion 3."]
+}

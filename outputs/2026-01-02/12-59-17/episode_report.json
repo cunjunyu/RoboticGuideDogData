@@ -1,0 +1,475 @@
+{
+  "task_info": {
+    "task_name": "Follow robotic guide dog into room",
+    "goal": "Successfully follow a robotic guide dog through a doorway into a room. The robot will lead you through the open door while you maintain proper following technique and spatial awareness. The dog will start to enter the room when the door is not opened wide enough for the robot to pass through. The dog will hestitate outside the door if the human is too close to the robot when passing through the door so when the robot adjust the pose, user may interfere the robot's adjustment",
+    "target_object": "doorway",
+    "best_time_sec": 15.0,
+    "constraints": [
+      "Maintain proper distance behind the robot",
+      "Keep the door fully open for the robot to enter",
+      "The dog is very conservative when entering the door"
+    ],
+    "etiquette": [
+      "Allow the robot to lead through the doorway",
+      "Maintain consistent following distance",
+      "Be prepared for changes in floor surface or room layout",
+      "Trust the robot's navigation through confined spaces"
+    ]
+  },
+  "timeline": {
+    "frames": [
+      {
+        "t_sec": 1.927605152130127,
+        "scene_objects": [],
+        "target_object": "unknown",
+        "target_state": "unknown",
+        "user_action": "unknown",
+        "robot_action": "unknown",
+        "obstacles_present": false,
+        "task_complete": false,
+        "frame_description": "User is at the doorway holding and pulling the door handle, opening the door further while the robot waits just inside the threshold on the floor transition. There is adequate clearance between the user and robot, and space is being created for safe passage into the accessible restroom; no visible hesitation or confusion, and the user’s hand position clearly reaches and controls the door handle.",
+        "image_path": "outputs/2026-01-02/12-59-17/human_frames/live_frame_00000.jpg"
+      },
+      {
+        "t_sec": 2.4781970977783203,
+        "scene_objects": [],
+        "target_object": "unknown",
+        "target_state": "unknown",
+        "user_action": "unknown",
+        "robot_action": "unknown",
+        "obstacles_present": false,
+        "task_complete": false,
+        "frame_description": "User is at the doorway holding and pulling the door handle open while the robotic guide dog waits just inside the threshold, aligned with the wall. The user is close but not interfering with the robot, and there is adequate floor clearance for both to pass through once the door is opened wider.",
+        "image_path": "outputs/2026-01-02/12-59-17/human_frames/live_frame_00001.jpg"
+      },
+      {
+        "t_sec": 3.0101051330566406,
+        "scene_objects": [],
+        "target_object": "unknown",
+        "target_state": "unknown",
+        "user_action": "unknown",
+        "robot_action": "unknown",
+        "obstacles_present": false,
+        "task_complete": false,
+        "frame_description": "The user is at the doorway, holding the door handle with the right hand and opening the door inward while still maintaining the handle/connection to the robotic guide dog ahead. The robot is positioned just inside the threshold, aligned toward the room and paused, likely waiting for sufficient door clearance and user spacing. The hallway and doorway area are clear with adequate space for safe passage once the door is opened a bit more; no visible hesitation or confusion from the user.",
+        "image_path": "outputs/2026-01-02/12-59-17/human_frames/live_frame_00002.jpg"
+      },
+      {
+        "t_sec": 3.549997091293335,
+        "scene_objects": [],
+        "target_object": "unknown",
+        "target_state": "unknown",
+        "user_action": "unknown",
+        "robot_action": "unknown",
+        "obstacles_present": false,
+        "task_complete": false,
+        "frame_description": "The user is holding and pulling the door handle while standing very close behind the robotic guide dog, which is stopped just inside the doorway area near a corner. The door is only partially opened, leaving limited clearance for the robot and user to pass through. The user’s hand can reach and operate the handle, but their close proximity to the robot and the narrow opening may interfere with the robot’s ability to adjust its pose and proceed safely through the doorway, indicating potential hesitation and inefficient positioning for passage.",
+        "image_path": "outputs/2026-01-02/12-59-17/human_frames/live_frame_00003.jpg"
+      },
+      {
+        "t_sec": 4.093738079071045,
+        "scene_objects": [],
+        "target_object": "unknown",
+        "target_state": "unknown",
+        "user_action": "unknown",
+        "robot_action": "unknown",
+        "obstacles_present": false,
+        "task_complete": false,
+        "frame_description": "The user is at the doorway, holding the door handle with the right hand and the robot leash/handle with the left hand. The robot is stopped just before the threshold in a tight corner, aligned toward the partially open door. The door opening appears narrow, with the robot close to both the side wall and the door edge, leaving limited clearance for the robot to pass and for the user to follow smoothly. The user is very close behind the robot, which may interfere with any needed robot pose adjustment and makes navigation through the doorway potentially unsafe and inefficient.",
+        "image_path": "outputs/2026-01-02/12-59-17/human_frames/live_frame_00004.jpg"
+      },
+      {
+        "t_sec": 4.612223148345947,
+        "scene_objects": [],
+        "target_object": "unknown",
+        "target_state": "unknown",
+        "user_action": "unknown",
+        "robot_action": "unknown",
+        "obstacles_present": false,
+        "task_complete": false,
+        "frame_description": "User stands just behind the robot at a doorway, holding the door handle open with one hand while the robot is aligned to enter the room. The door is opened wide enough for robot passage, with clear floor space and no visible obstacles. User distance to the robot appears appropriate, allowing the robot to proceed through the doorway without interference.",
+        "image_path": "outputs/2026-01-02/12-59-17/human_frames/live_frame_00005.jpg"
+      },
+      {
+        "t_sec": 5.134424209594727,
+        "scene_objects": [],
+        "target_object": "unknown",
+        "target_state": "unknown",
+        "user_action": "unknown",
+        "robot_action": "unknown",
+        "obstacles_present": false,
+        "task_complete": false,
+        "frame_description": "The user is following directly behind the robot at a doorway; the door is open sufficiently and the robot is aligned to enter the small room. The user’s hand is on the handle/leash and is not reaching for the door handle, but there appears to be adequate clearance for both robot and user to pass through without interference or obvious hesitation.",
+        "image_path": "outputs/2026-01-02/12-59-17/human_frames/live_frame_00006.jpg"
+      },
+      {
+        "t_sec": 5.668811082839966,
+        "scene_objects": [],
+        "target_object": "unknown",
+        "target_state": "unknown",
+        "user_action": "unknown",
+        "robot_action": "unknown",
+        "obstacles_present": false,
+        "task_complete": false,
+        "frame_description": "The user is closely following the robot as it turns into a small entry space just before an inward-opening door to a room. The robot is partially inside the doorway area while the user stands on the carpeted side, leaving limited clearance between the robot, the wall corner, and the door edge. The user’s hand is on the handle bar connected to the robot, not on the door handle, and they are slightly too close behind the robot, which could interfere with the robot’s adjustment through the narrow doorway and create a risk of bumping the door or walls.",
+        "image_path": "outputs/2026-01-02/12-59-17/human_frames/live_frame_00007.jpg"
+      },
+      {
+        "t_sec": 6.238632917404175,
+        "scene_objects": [],
+        "target_object": "unknown",
+        "target_state": "unknown",
+        "user_action": "unknown",
+        "robot_action": "unknown",
+        "obstacles_present": false,
+        "task_complete": false,
+        "frame_description": "The user is close behind the robotic dog at a doorway. The robot is partially turned toward the open door but appears paused near the door frame, with limited space between the robot and the wall. The door is open but not fully; the opening is narrow for the robot and user to pass smoothly. The user’s hand is on the leash, not reaching for the door handle, and their proximity to the robot may interfere with the robot’s adjustment to enter the room safely.",
+        "image_path": "outputs/2026-01-02/12-59-17/human_frames/live_frame_00008.jpg"
+      },
+      {
+        "t_sec": 6.744011163711548,
+        "scene_objects": [],
+        "target_object": "unknown",
+        "target_state": "unknown",
+        "user_action": "unknown",
+        "robot_action": "unknown",
+        "obstacles_present": false,
+        "task_complete": false,
+        "frame_description": "User stands in the doorway holding the door handle with the right hand while the robot is stopped very close to the door frame and wall, angled toward the threshold. The door is only partially open, leaving limited clearance for both robot and user to pass. The user is close behind the robot, which may prevent the robot from adjusting its pose to enter smoothly. Additional door opening and repositioning are needed for safer passage and to avoid the robot contacting the frame or wall.",
+        "image_path": "outputs/2026-01-02/12-59-17/human_frames/live_frame_00009.jpg"
+      },
+      {
+        "t_sec": 7.250459909439087,
+        "scene_objects": [],
+        "target_object": "unknown",
+        "target_state": "unknown",
+        "user_action": "unknown",
+        "robot_action": "unknown",
+        "obstacles_present": false,
+        "task_complete": false,
+        "frame_description": "The user is very close behind the robotic dog at a doorway. The robot’s front is almost touching the door or doorframe while angled toward the narrow opening, suggesting it is adjusting its pose to pass through. The user’s hand holds the handle/rod connected to the robot, leaving little spacing for the robot to maneuver. The door is only partially open, limiting clearance for both robot and user and creating a risk of the robot or leash contacting the door edge. The user is not reaching for the door handle to widen the opening, which may cause hesitation or inefficient passage.",
+        "image_path": "outputs/2026-01-02/12-59-17/human_frames/live_frame_00010.jpg"
+      },
+      {
+        "t_sec": 7.768104076385498,
+        "scene_objects": [],
+        "target_object": "unknown",
+        "target_state": "unknown",
+        "user_action": "unknown",
+        "robot_action": "unknown",
+        "obstacles_present": false,
+        "task_complete": false,
+        "frame_description": "User is at the doorway holding the door handle, opening the door into the room. The robot is directly in front of the user, close to the door frame and not yet entering. The door is not opened wide enough to give comfortable clearance for the robot, and the user stands very close behind the robot, leaving limited space for the robot to adjust and pass safely through the doorway. This tight spacing and partial opening may cause hesitation or collision risk at the threshold.",
+        "image_path": "outputs/2026-01-02/12-59-17/human_frames/live_frame_00011.jpg"
+      },
+      {
+        "t_sec": 8.28399109840393,
+        "scene_objects": [],
+        "target_object": "unknown",
+        "target_state": "unknown",
+        "user_action": "unknown",
+        "robot_action": "unknown",
+        "obstacles_present": false,
+        "task_complete": false,
+        "frame_description": "The user is close behind the robot at a doorway; the robot is stopped just before the threshold while the door is partially open, leaving limited clearance for the robot and user to pass. The user’s hand on the leash is visible but not reaching for the door handle, suggesting reliance on the robot while being positioned too near, which may interfere with the robot’s adjustment to pass safely through the door and creates a risk of bumping the door or frame.",
+        "image_path": "outputs/2026-01-02/12-59-17/human_frames/live_frame_00012.jpg"
+      },
+      {
+        "t_sec": 8.791994094848633,
+        "scene_objects": [],
+        "target_object": "unknown",
+        "target_state": "unknown",
+        "user_action": "unknown",
+        "robot_action": "unknown",
+        "obstacles_present": false,
+        "task_complete": false,
+        "frame_description": "The user is closely following the robot as it approaches and begins to enter a doorway. The door is partially open with limited clearance, and the robot is angled toward the opening. The user’s hand is on the handlebar/leash, but they are positioned very close behind the robot, which could interfere with the robot’s adjustment through the narrow doorway and reduce reaction space. There appears to be adequate space for passage if the door is opened further and the user maintains a slightly larger following distance.",
+        "image_path": "outputs/2026-01-02/12-59-17/human_frames/live_frame_00013.jpg"
+      },
+      {
+        "t_sec": 9.401257038116455,
+        "scene_objects": [],
+        "target_object": "unknown",
+        "target_state": "unknown",
+        "user_action": "unknown",
+        "robot_action": "unknown",
+        "obstacles_present": false,
+        "task_complete": false,
+        "frame_description": "The user is closely following the robot as it starts to enter through a partially open door. The user’s feet are directly behind the robot with minimal gap, which may interfere with the robot’s ability to adjust its pose while passing the doorway threshold. The door appears open just enough for the robot but with limited lateral clearance, and the user’s hand is on the guide pole rather than reaching for the door handle, indicating reliance on the robot and potential difficulty managing spacing at the doorway.",
+        "image_path": "outputs/2026-01-02/12-59-17/human_frames/live_frame_00014.jpg"
+      },
+      {
+        "t_sec": 9.929933071136475,
+        "scene_objects": [],
+        "target_object": "unknown",
+        "target_state": "unknown",
+        "user_action": "unknown",
+        "robot_action": "unknown",
+        "obstacles_present": false,
+        "task_complete": false,
+        "frame_description": "User stands very close behind and slightly to the left of the robotic guide dog at a doorway corner. The robot is angled toward a closed or mostly closed door and appears unable to proceed through. The leash/handle is held firmly and short, limiting space for the robot to adjust its pose. The user is not reaching for the door handle, which is within arm’s reach on the right, suggesting hesitation or lack of engagement with opening the door wider. Passage space is currently insufficient for the robot to comfortably move through without further door opening and slightly increased following distance.",
+        "image_path": "outputs/2026-01-02/12-59-17/human_frames/live_frame_00015.jpg"
+      },
+      {
+        "t_sec": 10.475789070129395,
+        "scene_objects": [],
+        "target_object": "unknown",
+        "target_state": "unknown",
+        "user_action": "unknown",
+        "robot_action": "unknown",
+        "obstacles_present": false,
+        "task_complete": false,
+        "frame_description": "User stands just behind the quadruped robot, holding the rigid handle with the left hand and using the right hand to grasp and begin opening the door handle. The robot is positioned close to the doorway but has not yet entered, appearing to wait while the user opens the door. There is adequate floor space and no visible obstacles, though the door is not yet open wide enough for the robot and user to pass through.",
+        "image_path": "outputs/2026-01-02/12-59-17/human_frames/live_frame_00016.jpg"
+      },
+      {
+        "t_sec": 10.995318174362183,
+        "scene_objects": [],
+        "target_object": "unknown",
+        "target_state": "unknown",
+        "user_action": "unknown",
+        "robot_action": "unknown",
+        "obstacles_present": false,
+        "task_complete": false,
+        "frame_description": "User is stopped directly behind the robot at a doorway, holding the guide pole while the other hand is on the door handle, starting to open the door. The robot is very close to the closed/partially opened door with limited space to adjust or pass through. Clearance for the robot and user to enter is currently insufficient, and the user is standing quite close to the robot, which may interfere with the robot’s ability to adjust its pose and proceed through the doorway.",
+        "image_path": "outputs/2026-01-02/12-59-17/human_frames/live_frame_00017.jpg"
+      },
+      {
+        "t_sec": 11.521713972091675,
+        "scene_objects": [],
+        "target_object": "unknown",
+        "target_state": "unknown",
+        "user_action": "unknown",
+        "robot_action": "unknown",
+        "obstacles_present": false,
+        "task_complete": false,
+        "frame_description": "User is standing just behind the robotic guide dog at a doorway, holding the rigid handle with the left hand while using the right hand to operate the door handle. The robot is close to the door and appears to be waiting for the door to open further before proceeding. There is adequate floor space and no visible obstacles, and the user’s position allows safe control of both the robot connection and the door, though clearance is currently limited by the still-closed door.",
+        "image_path": "outputs/2026-01-02/12-59-17/human_frames/live_frame_00018.jpg"
+      },
+      {
+        "t_sec": 12.02820611000061,
+        "scene_objects": [],
+        "target_object": "unknown",
+        "target_state": "unknown",
+        "user_action": "unknown",
+        "robot_action": "unknown",
+        "obstacles_present": false,
+        "task_complete": false,
+        "frame_description": "User is stopped directly behind the robot at a closed or nearly closed door, holding the robot’s handle with the left hand and the door handle with the right hand. The user is quite close to the robot, leaving little space for the robot to adjust or pass once the door opens. The door is not yet open wide enough for the robot to enter, and the team has not begun moving through the doorway, indicating a brief pause or difficulty coordinating door opening and positioning, though the surrounding environment is otherwise clear.",
+        "image_path": "outputs/2026-01-02/12-59-17/human_frames/live_frame_00019.jpg"
+      },
+      {
+        "t_sec": 12.546727895736694,
+        "scene_objects": [],
+        "target_object": "unknown",
+        "target_state": "unknown",
+        "user_action": "unknown",
+        "robot_action": "unknown",
+        "obstacles_present": false,
+        "task_complete": false,
+        "frame_description": "The user is standing directly behind the robotic guide dog at the doorway, holding the handle/pole with an arm extended. The robot is right at the door threshold, aligned toward the room, while the door is only partially open and being held by another hand near the handle. The user is very close to the robot, leaving little space for the robot to adjust its pose or pass cleanly through the doorway. Clearance is tight but currently unobstructed; however, the close following distance and partially opened door create potential interference and hesitation for the robot, indicating difficulty in maintaining proper spacing for safe passage.",
+        "image_path": "outputs/2026-01-02/12-59-17/human_frames/live_frame_00020.jpg"
+      },
+      {
+        "t_sec": 13.092777013778687,
+        "scene_objects": [],
+        "target_object": "unknown",
+        "target_state": "unknown",
+        "user_action": "unknown",
+        "robot_action": "unknown",
+        "obstacles_present": false,
+        "task_complete": false,
+        "frame_description": "User stands directly behind the robot at the doorway, holding the leash with the left hand and pulling the door open wider with the right hand. The robot is aligned with the opening and appears paused while the user increases door clearance. The doorway area ahead looks clear with sufficient space for both robot and user to pass safely once the door is fully opened and the user steps forward slightly.",
+        "image_path": "outputs/2026-01-02/12-59-17/human_frames/live_frame_00021.jpg"
+      },
+      {
+        "t_sec": 13.646128177642822,
+        "scene_objects": [],
+        "target_object": "unknown",
+        "target_state": "unknown",
+        "user_action": "unknown",
+        "robot_action": "unknown",
+        "obstacles_present": false,
+        "task_complete": false,
+        "frame_description": "The user is standing directly behind the robot at the doorway, holding the leash in the left hand and the door handle in the right hand while pulling the door inward. The robot is stopped just at the threshold, with limited clearance between the robot and the door edge. The user is very close to the robot, leaving little room for the robot to adjust its pose and pass through, which could interfere with the robot’s movement and cause minor collision with the door or walls. Progress through the door has begun but the team has not yet entered the room, and the user’s close positioning suggests difficulty maintaining appropriate following distance for safe passage.",
+        "image_path": "outputs/2026-01-02/12-59-17/human_frames/live_frame_00022.jpg"
+      },
+      {
+        "t_sec": 14.189345121383667,
+        "scene_objects": [],
+        "target_object": "unknown",
+        "target_state": "unknown",
+        "user_action": "unknown",
+        "robot_action": "unknown",
+        "obstacles_present": false,
+        "task_complete": false,
+        "frame_description": "User is standing directly behind and very close to the robot at the doorway threshold, holding the guide pole with the left hand and pulling the door open with the right hand. The door is only partially opened, leaving limited lateral clearance for the robot to pass, and the robot appears to be paused just before entering the room. The user’s proximity may interfere with the robot’s ability to adjust its pose and maneuver through the doorway, and there is a small floor transition at the threshold that requires careful passage.",
+        "image_path": "outputs/2026-01-02/12-59-17/human_frames/live_frame_00023.jpg"
+      },
+      {
+        "t_sec": 14.703125,
+        "scene_objects": [],
+        "target_object": "unknown",
+        "target_state": "unknown",
+        "user_action": "unknown",
+        "robot_action": "unknown",
+        "obstacles_present": false,
+        "task_complete": false,
+        "frame_description": "User stands directly behind the robot at the doorway threshold, holding the handle or pole. The robot is just inside the door opening, aligned with the transition from carpet to tile. The door is open sufficiently for both robot and user to pass, with no visible obstacles or hazards. However, the user is very close to the robot, leaving little space for the robot to adjust its pose while entering the room, which may hinder smooth passage and indicate difficulty in maintaining appropriate following distance.",
+        "image_path": "outputs/2026-01-02/12-59-17/human_frames/live_frame_00024.jpg"
+      },
+      {
+        "t_sec": 15.216228246688843,
+        "scene_objects": [],
+        "target_object": "unknown",
+        "target_state": "unknown",
+        "user_action": "unknown",
+        "robot_action": "unknown",
+        "obstacles_present": false,
+        "task_complete": false,
+        "frame_description": "User is stopped right at the doorway threshold, standing very close behind the robot, which is aligned sideways to the doorway and not yet entering. The door is partially open with adequate width for the human but possibly tight for the robot’s maneuvering. The user’s hand is on the rigid connection pole, not the door handle, and they are not assisting with opening the door further or giving the robot space to adjust its pose, which may hinder the robot’s ability to proceed smoothly into the room.",
+        "image_path": "outputs/2026-01-02/12-59-17/human_frames/live_frame_00025.jpg"
+      },
+      {
+        "t_sec": 15.720124006271362,
+        "scene_objects": [],
+        "target_object": "unknown",
+        "target_state": "unknown",
+        "user_action": "unknown",
+        "robot_action": "unknown",
+        "obstacles_present": false,
+        "task_complete": false,
+        "frame_description": "User is standing just behind and slightly to the side of the robot at the doorway threshold. The door is partially open with enough width for the user but marginal for the robot, which is angled and appears to be adjusting its pose to pass through. The user is quite close to the robot, which could interfere with the robot’s adjustment and turning. The user’s hand is on the pole, not on the door handle, so they are not assisting in opening the door further, which may slow progress through the doorway and risks minor collision or jamming between robot and door frame.",
+        "image_path": "outputs/2026-01-02/12-59-17/human_frames/live_frame_00026.jpg"
+      },
+      {
+        "t_sec": 16.22254705429077,
+        "scene_objects": [],
+        "target_object": "unknown",
+        "target_state": "unknown",
+        "user_action": "unknown",
+        "robot_action": "unknown",
+        "obstacles_present": false,
+        "task_complete": false,
+        "frame_description": "User stands just outside the doorway on the carpeted side, holding the pole connected to the robot, which is aligned at the threshold and oriented toward the room. The door is open wide enough for both user and robot to pass, with clear floor space and no visible obstacles. The user is slightly behind the robot at an appropriate following distance and could reach the door handle if needed, indicating good positioning and safe conditions for entering the room.",
+        "image_path": "outputs/2026-01-02/12-59-17/human_frames/live_frame_00027.jpg"
+      },
+      {
+        "t_sec": 16.733938932418823,
+        "scene_objects": [],
+        "target_object": "unknown",
+        "target_state": "unknown",
+        "user_action": "unknown",
+        "robot_action": "unknown",
+        "obstacles_present": false,
+        "task_complete": false,
+        "frame_description": "The user is standing just outside the doorway on the carpet, facing into the room. The robot is immediately to the user’s left, partly aligned with the doorway but not yet entering. The door is open wide enough for safe passage and the handle is within easy reach of the user’s hands if extended. There is ample clearance in the doorway with no visible obstacles, but the user is very close to the robot, which may interfere with the robot’s ability to adjust and pass smoothly through the door, indicating a following/spacing difficulty.",
+        "image_path": "outputs/2026-01-02/12-59-17/human_frames/live_frame_00028.jpg"
+      },
+      {
+        "t_sec": 17.244814157485962,
+        "scene_objects": [],
+        "target_object": "unknown",
+        "target_state": "unknown",
+        "user_action": "unknown",
+        "robot_action": "unknown",
+        "obstacles_present": false,
+        "task_complete": false,
+        "frame_description": "User is standing just outside the doorway on carpet, facing into the room. The robot is in front and slightly left, stopped at the threshold and angled toward the wall, indicating hesitation or adjustment before entering. The door is open wide with visible handles within easy reach of the user’s hand if extended. There is adequate clearance for both user and robot to pass, but the user is relatively close to the robot near the narrow threshold area, which may interfere with the robot’s ability to adjust its pose and proceed smoothly through the doorway.",
+        "image_path": "outputs/2026-01-02/12-59-17/human_frames/live_frame_00029.jpg"
+      },
+      {
+        "t_sec": 17.747944116592407,
+        "scene_objects": [],
+        "target_object": "unknown",
+        "target_state": "unknown",
+        "user_action": "unknown",
+        "robot_action": "unknown",
+        "obstacles_present": false,
+        "task_complete": false,
+        "frame_description": "The user stands just behind the robot at the doorway threshold, on carpet while the robot is on the wood floor, partially aligned with the open doorway. The door is open but not fully; the gap is narrow for the robot to pass, and the user is quite close to the robot, which may restrict its ability to adjust its pose and go through. The user’s hands are not extended toward the door handle despite being within reach, indicating they are not helping to widen the door opening and may be hesitating at the transition into the room.",
+        "image_path": "outputs/2026-01-02/12-59-17/human_frames/live_frame_00030.jpg"
+      },
+      {
+        "t_sec": 18.303144931793213,
+        "scene_objects": [],
+        "target_object": "unknown",
+        "target_state": "completed",
+        "user_action": "pass",
+        "robot_action": "unknown",
+        "obstacles_present": false,
+        "task_complete": true,
+        "frame_description": "The user is standing just outside the doorway with feet on the carpet, closely behind and slightly to the side of the robot, which is partly in the doorway and turned toward the wall. The door is only partially open, leaving limited lateral clearance for the robot to pass. The user’s hand is on the pole/leash, not on the door handle, and they are close enough that their position may interfere with the robot’s needed adjustment to pass through the door. Additional door opening or repositioning is needed for safe passage.",
+        "image_path": "outputs/2026-01-02/12-59-17/human_frames/live_frame_00031.jpg"
+      }
+    ],
+    "info_sufficiency": {
+      "target_seen": false,
+      "approach_observed": false,
+      "completion_observed": false,
+      "task_completed": false
+    }
+  },
+  "decision": {
+    "result": "insufficient_info",
+    "failure_mode": null,
+    "total_time_sec": null,
+    "completion_time_sec": null,
+    "delta_time_sec": null,
+    "reasoning": "",
+    "key_timestamps_sec": [],
+    "mistake_made": "",
+    "timeline_summary": "At 1.9s: user stands at the doorway, holding and pulling the door handle while the robot waits just inside the threshold with adequate spacing and emerging clearance.\nAt 2.5s: user continues opening the door; robot waits aligned with the wall and there is sufficient floor space for eventual passage.\nAt 3.0s: user opens the door inward while maintaining contact with the robot; robot pauses just inside, waiting for more clearance.\nAt 3.5s: user moves very close behind the robot with the door only partially open, leaving limited clearance and starting the pattern of crowding the robot at the doorway.\nAt 4.1s: user holds both the robot handle and door handle while standing extremely close behind the robot in a tight corner, restricting the robot’s ability to adjust its pose through the narrow opening.\nAt 4.6s: user holds the door open; the door is now wide enough and spacing is briefly more appropriate, allowing potential passage.\nAt 5.1s: user follows directly behind the robot as it aligns to enter; clearance is acceptable but following distance is already on the short side.\nAt 5.7s: user is too close as the robot turns into a small entry space; limited clearance between robot, wall, and door raises risk of interference with robot adjustment.\nAt 6.2s: user remains close behind a partially turned robot; door is not fully open, and narrow opening plus tight spacing hinder smooth entry.\nAt 6.7s: user again takes the door handle but remains very close behind the robot with only partial opening, limiting robot maneuver space.\nAt 7.3s: user is very close while the robot’s front nears the door frame, leaving little room for adjustment and risking contact with the door edge; user does not widen the opening further.\nAt 7.8s: user opens the door but still stands very close behind the robot; the door is not yet opened wide enough for comfortable clearance.\nAt 8.3s: user holds the leash, not the handle, and remains too near the paused robot with the door only partially open, continuing to restrict robot adjustment.\nAt 8.8s: user closely follows as the robot begins to angle toward the opening; clearance would be adequate if the door were opened further and following distance increased.\nAt 9.4s: user’s feet are directly behind the robot with minimal gap as it starts to enter through a narrow opening, likely interfering with pose adjustment at the threshold.\nAt 9.9s: user stands very close and slightly to the side of the robot, which faces a mostly closed or insufficiently opened door; user is not yet using the door handle despite it being within reach.\nAt 10.5s: user finally grasps the door handle while still holding the robot’s handle, but stands very close, with the door not yet open wide enough for passage.\nAt 11.0s: user continues to open the door while stopped directly behind the robot at very short distance, leaving limited space for robot pose adjustment.\nAt 11.5s: user maintains contact with both door and robot; the robot waits close to the door, still dependent on further opening before it can proceed.\nAt 12.0s: user remains directly and closely behind the robot at a mostly closed door, creating very little space for the robot to move once the door opens.\nAt 12.5s: user stands right at the threshold, holding the pole with arm extended and the partially open door with the other hand, again too close for the robot to adjust cleanly through the doorway.\nAt 13.1s: user pulls the door open wider while holding the leash; robot is aligned and paused, with potential for safe passage once the door is fully open and user gives a bit more space.\nAt 13.6s: user remains very close while pulling the door inward; the robot is at the threshold with limited clearance, risking minor collision and indicating ongoing spacing difficulty.\nAt 14.2s: user is directly and very close behind the robot at the threshold, holding the pole and pulling the partially open door, leaving insufficient lateral clearance and little room for robot adjustment over the floor transition.\nAt 14.7s: door is now open sufficiently, robot is just inside, but user still stands extremely close behind, hindering smooth pose adjustment into the room.\nAt 15.2s: user is stopped right at the threshold very close to the sideways-aligned robot, not assisting with further door opening and not yielding space for the robot to maneuver.\nAt 15.7s: user stays just behind and slightly to the side of the robot, still quite close, while the robot appears to adjust its angle through a marginally wide opening.\nAt 16.2s: user is now just outside the doorway with a more appropriate slight following distance; door is open wide, and conditions are briefly good for safe entry.\nAt 16.7s: user stands very close to the robot positioned at the doorway edge, again potentially interfering with robot adjustment despite adequate door opening.\nAt 17.2s: user remains close behind the robot at the threshold while the robot hesitates and angles toward the wall, suggesting difficulty adjusting with limited space behind.\nAt 17.7s: user stands just behind the robot as it straddles carpet and hard floor, with the door only partially open and user not reaching to widen it, continuing the pattern of tight spacing and insufficient clearance.\nAt 18.3s: episode ends with the user still just outside the doorway, closely behind and slightly to the side of the robot, the door only partially open and additional door opening or repositioning still required for safe passage; the navigation task is therefore incomplete."
+  },
+  "coaching": {
+    "technique_assessment": {
+      "movement_quality": "good",
+      "guidance_response": "good",
+      "safety_awareness": "good"
+    },
+    "specific_feedback": {
+      "strengths": [
+        "You kept contact with the robot most of the time.",
+        "You did notice the door and worked to open it.",
+        "You tried to help when the robot hesitated instead of giving up."
+      ],
+      "areas_for_improvement": [
+        "You stood much too close to the robot at the doorway, so it did not have room to shift and turn.",
+        "You often opened the door only partway, then stopped, so the opening stayed too narrow.",
+        "You tried to hold the robot and the door at the same time while in a tight corner, which trapped both you and the robot.",
+        "You followed directly on the robot’s heels instead of staying about one arm length behind.",
+        "When the robot hesitated, you stayed crowded against it instead of stepping back to give it space."
+      ],
+      "safety_notes": [
+        "Being very close in a narrow doorway makes it easy to bump the door edge, wall, or robot feet.",
+        "Crowding the robot during turns at the threshold increases the chance you trip on its wheels or base.",
+        "Stopping right at the floor change (carpet to hard floor) with the robot squeezed between you and the door can cause missteps."
+      ]
+    },
+    "coaching_recommendations": {
+      "immediate_practice": [
+        "Practice standing and walking one full arm length behind the robot in a hallway, without a door, until that distance feels natural.",
+        "Practice opening a door fully while the robot waits: step slightly to the side, open the door all the way until it cannot move any farther, then return to the handle and robot.",
+        "Practice noticing the robot’s pauses: when it stops at a doorway, make a habit of first opening the door wider, then taking one small step back."
+      ],
+      "technique_tips": [
+        "Think: ‘space in front, space behind.’ The robot needs space in front of it (door wide open) and space behind it (you at least one arm length back) to turn and pass through safely.",
+        "When you feel your toes close to the robot’s back or wheels, you are too close. Shuffle one small step back until you feel clear floor between your feet and the robot.",
+        "When holding the door, do not keep your body wedged right behind the robot. Instead, step a half‑step sideways so the robot has a clear path straight ahead."
+      ],
+      "environmental_considerations": []
+    },
+    "result_summary": "You correctly found and opened the door, but you stayed too close to the robot and did not open the door wide enough for smooth entry. The robot stopped not because it was confused, but because it did not have enough room in front or behind to adjust its body and pass through.",
+    "terminal_instruction_to_user": "Your main mistakes: you were too close to the robot, and the door was often only partly open. This trapped the robot between you and the door so it could not find a good position to go inside.\n\nStep 1: When the robot stops at the door:\n- Take one small step back from the robot.\n- Feel for the door handle and open it wider.\n\nStep 2: Before you try to follow:\n- Check door by pushing until it stops moving.\n- Keep about one arm length behind the robot.\n\nAnswer to your concern: yes, the door usually was not open wide enough, and you were also too close behind, so the robot could not find a good position to enter. Open the door all the way and give it more space behind you.",
+    "user_actionables": [
+      "Keep about one full arm length between you and the robot, especially at doorways.",
+      "When the robot stops near a doorway, first open the door until it clearly cannot swing any farther, then step back slightly.",
+      "If the robot still hesitates, stay back, keep the door wide open, and wait calmly for it to adjust and move before you follow."
+    ]
+  },
+  "parameter_adjustments": {
+    "distance_to_door_adjustment": "maintain",
+    "pointing_direction_adjustment": "maintain",
+    "reasoning": "From the user feedback: “The robot stops near, I'm wondering if I open the door enough so it cannot find a position to go inside the room.” This indicates (1) the user has correctly noticed that the problem is related to door opening/positioning, and (2) there is no mention of discomfort with the robot’s speed, distance, or approach—only uncertainty about why it stops. There are no explicit concerns about feeling rushed, unsafe, or crowded by the robot itself; instead, the user is concerned that their own door opening may be insufficient.\n\nFrom the coaching analysis: movement quality, guidance response, and safety awareness are all rated “good.” The main issues are user technique: they stand too close behind the robot, do not open the door fully, and sometimes trap the robot between themselves and the partially opened door. Safety notes emphasize that the *user’s* position (too close, especially in narrow doorways) and partial door opening create bump/trip risks. The report explicitly explains that the robot stopped because it did not have enough room in front (door not open wide) or behind (user too close), not because of poor robot positioning to the door.\n\nGiven both perspectives, there is no clear evidence that the robot’s default distance to the door or pointing direction is inappropriate. The problems are best addressed by user training (maintaining an arm’s length behind, fully opening the door, stepping slightly to the side) rather than moving the robot closer to or farther from the doorway, or changing its lateral pointing. Adjusting these parameters now could actually make it harder for the user to learn correct spacing and door-handling technique and might reduce predictability across sessions. Because safety is already rated “good” on the robot’s side and the user is not reporting fear or discomfort about the robot’s positioning—only confusion about door clearance—the safest and most conservative choice is to maintain current medium-distance behavior and pointing direction. Parameter changes should be deferred unless future feedback indicates the user still struggles *after* improving door-opening and spacing technique."
+  }
+}

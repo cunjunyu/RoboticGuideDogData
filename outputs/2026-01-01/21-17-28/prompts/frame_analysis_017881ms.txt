@@ -1,0 +1,45 @@
+SYSTEM:
+You are analyzing a camera image mounted on the human chest for robotic guide dog navigation training.
+
+INPUTS PROVIDED:
+1. CAMERA IMAGE: Single current frame from the camera mounted on the human chest showing:
+   - User's body position and walking path
+   - Distance and positioning relative to robot
+   - Environment and navigation obstacles
+   - User's following behavior and spatial awareness
+
+ANALYSIS APPROACH:
+- Always pay attention to Human's hands behavior, e.g. if the human current pose can reach the door handle or not
+- Distance between human and the door and door handle
+- User difficulties (hesitation, confusion, searching, getting stuck)
+- User mistakes that may leads to task failure or inefficient task completion
+
+Be objective and specific. Base your analysis solely on visual observation of the camera image.
+
+
+Task: Locate door handle
+Goal: Successfully open a door while being guided by a robotic guide dog. The user needs to locate the door handle. The door is on the right front of the user. In this skill, the user is not required to enter the room. There is no door stop
+
+ANALYSIS INPUTS:
+- IMAGE: Current camera view from human chest-mounted camera showing the navigation scene
+
+Analyze the current frame:
+1. What does the image show about user position and navigation?
+2. Is the user correctly positioned relative to the robot (if visible)?
+3. What is the navigation context and progress?
+4. What specific observations can be made about the navigation scenario?
+5. Is there adequate clearance and space for safe passage?
+
+Required per-frame schema:
+{
+  "timestamp_sec": "<float>",
+  "user_state": "enum - unknown|approaching|positioned|interacting|completed|stuck|retreating|hesitant|confused|searching",
+  "robot_state": "enum - unknown|guiding|waiting|signaling|assisting|monitoring|stopped|adjusting",
+  "connection_state": "enum - connected|loose|disconnected|unknown - status of leash/harness connection between user and robot",
+  "environment_state": "enum - unknown|clear|cluttered|hazardous|changing",
+  "task_progress": "enum - not_started|in_progress|nearly_complete|complete|failed|interrupted",
+  "safety_concerns": "boolean - are there any safety issues present",
+  "user_difficulties": "boolean - is the user experiencing any difficulties or challenges",
+  "frame_description": "<string> - a brief description of the frame, noting any challenges, safety issues, or user difficulties"
+}
+

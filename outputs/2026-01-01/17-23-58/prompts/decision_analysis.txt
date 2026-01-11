@@ -1,0 +1,302 @@
+SYSTEM:
+You are analyzing a robotic guide dog navigation episode to determine if the user successfully completed the navigation task.
+
+SUCCESS CRITERIA:
+- User followed the robotic guide dog's lead and cues
+- Proper distance maintained from the robot (about 1-2 feet)
+- User responded appropriately to robot's directional commands
+- Safe navigation without incidents or obstacles
+- Task objective was achieved completely and safely (e.g., reached door, opened door, entered room)
+- All actions were completed with adequate clearance and space for safe passage
+
+FAILURE INDICATORS:
+- User pulled ahead of robot instead of following
+- Incorrect distance maintained (too close or too far)
+- Failed to respond to robot's directional cues
+- Lost contact with robot's harness or guiding mechanism
+- Lack of awareness of surroundings
+- Task objective not achieved or completed incompletely
+- Insufficient clearance or space created, potentially causing safety issues or blocking passage
+
+
+Robotic Guide Dog Navigation Analysis
+Goal: Successfully open a door while being guided by a robotic guide dog. The user needs to locate the door handle. The door is on the right front of the user. In this skill, the user is not required to enter the room. There is no door stop
+
+Timeline: {
+  "frames": [
+    {
+      "t_sec": 1.9212799072265625,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "User is standing at the corner near the target door on the right, with the robot directly ahead by the wall and oriented toward the door. The door handle is clearly visible and within easy reach of the user’s right hand from this position. Corridor space is open and unobstructed, with no apparent hazards or signs of hesitation; user appears ready to locate and grasp the handle.",
+      "image_path": "outputs/2026-01-01/17-23-58/human_frames/live_frame_00000.jpg"
+    },
+    {
+      "t_sec": 2.43757700920105,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "User stands very close to the right-side door with the handle clearly visible and within easy arm’s reach. The robot guide is directly in front of the user, stopped near the door corner. Corridor space is clear with no immediate obstacles blocking movement or access to the handle, indicating the user is well positioned to reach for and operate the door handle.",
+      "image_path": "outputs/2026-01-01/17-23-58/human_frames/live_frame_00001.jpg"
+    },
+    {
+      "t_sec": 2.9621288776397705,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "User is standing close to the corner directly in front of a closed door on the right, with the robot stopped at the base of the door area and the user holding the handle or leash. The door handle is clearly visible and within easy reach of the user’s right hand, indicating the user is well positioned to locate and operate the handle. Surrounding hallway space is clear with adequate room and no visible obstacles or hazards.",
+      "image_path": "outputs/2026-01-01/17-23-58/human_frames/live_frame_00002.jpg"
+    },
+    {
+      "t_sec": 3.4715919494628906,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "User is standing directly in front of a restroom door on the right, with the door handle clearly visible and within easy reach of the outstretched right hand. The robotic guide dog is stopped close to the door at the user’s feet. The corner space is tight but unobstructed, with adequate clearance for standing and manipulating the handle; user appears to be reaching toward the handle without visible hesitation.",
+      "image_path": "outputs/2026-01-01/17-23-58/human_frames/live_frame_00003.jpg"
+    },
+    {
+      "t_sec": 3.99908185005188,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "User is at the restroom door corner with the robot stopped in front of the door. The user’s right hand is extended toward the door surface very close to the vertical pull handle and is within easy reach of the handle. The environment is uncluttered with adequate space around the user and robot, and there are no visible obstacles or safety hazards. The user appears to be correctly positioned to locate and grasp the handle, with no visible hesitation or confusion.",
+      "image_path": "outputs/2026-01-01/17-23-58/human_frames/live_frame_00004.jpg"
+    },
+    {
+      "t_sec": 4.524488925933838,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "User stands very close to the closed door at a corner with the robot directly in front. The user’s right arm is extended high toward the door sign, while the door handle is lower and slightly behind the user’s hand position, suggesting difficulty accurately locating the handle despite being within reach. Space around the user and robot is clear, but the user is pressed near the corner, which may limit comfortable repositioning.",
+      "image_path": "outputs/2026-01-01/17-23-58/human_frames/live_frame_00005.jpg"
+    },
+    {
+      "t_sec": 5.032207727432251,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "User is standing very close to the closed door on the right, with the robot positioned directly in front and aligned toward the door corner. The user’s right arm is extended high and forward onto the door surface, away from the actual handle area, indicating they are searching for the handle and not currently reaching it. The door handle is visible lower and nearer to the camera than the user’s hand. Surrounding floor space is clear with adequate room, but the user appears slightly mispositioned or uncertain about the handle location.",
+      "image_path": "outputs/2026-01-01/17-23-58/human_frames/live_frame_00006.jpg"
+    },
+    {
+      "t_sec": 5.535183906555176,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "User is standing very close to the corner where the wall meets the door, with the right hand on the upper part of the door near a sign while the door handle is directly below and within easy reach. The robot is positioned immediately in front of the user facing the door. The area around the user and door is clear, with adequate space to operate the handle and open the door if needed, though the user has not yet grasped the handle.",
+      "image_path": "outputs/2026-01-01/17-23-58/human_frames/live_frame_00007.jpg"
+    },
+    {
+      "t_sec": 6.036852836608887,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "User is in a corner near the door; right hand is on the wall rather than on the nearby door handle, suggesting they are searching for the handle. The robot is stopped in front of the user in a clear, unobstructed area with adequate space, but the user appears slightly misaligned and not yet interacting with the handle.",
+      "image_path": "outputs/2026-01-01/17-23-58/human_frames/live_frame_00008.jpg"
+    },
+    {
+      "t_sec": 6.539201021194458,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "The user is close to the door on the right, with their right hand extended and touching the door surface but not on the handle area. The robot is stopped directly ahead near the wall corner, indicating arrival at the door location. The user appears to be feeling along the door and wall to find the handle, suggesting some difficulty in precise handle localization. The surrounding space is clear with no visible obstacles blocking movement.",
+      "image_path": "outputs/2026-01-01/17-23-58/human_frames/live_frame_00009.jpg"
+    },
+    {
+      "t_sec": 7.043993711471558,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "The user is at a corner near a closed door on the right; the door edge and lower round hardware are visible but the handle is not within reach or clearly located. The robot is in front of the user near the corner, appearing stationary. There is clear floor space and no visible obstacles, but the user may be unsure where exactly the door handle is and how to orient their hand toward it.",
+      "image_path": "outputs/2026-01-01/17-23-58/human_frames/live_frame_00010.jpg"
+    },
+    {
+      "t_sec": 7.573765754699707,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "User is right next to the door on the right side and has already grasped the door handle with their hand, indicating correct positioning to operate it. The robot is in front and slightly left, stationary with adequate space around; the area near the door is clear and there are no visible obstacles or signs of hesitation.",
+      "image_path": "outputs/2026-01-01/17-23-58/human_frames/live_frame_00011.jpg"
+    },
+    {
+      "t_sec": 8.104907035827637,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "User is standing directly in front of the door, right hand firmly grasping the door handle on the right side, indicating the handle has been successfully located and the user is ready to open the door. The robot is positioned just behind and slightly to the left of the user with adequate space around them, and no visible obstacles blocking movement.",
+      "image_path": "outputs/2026-01-01/17-23-58/human_frames/live_frame_00012.jpg"
+    },
+    {
+      "t_sec": 8.648000001907349,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "User is standing very close to the right-side door, clearly reaching and gripping the door handle with their right hand. The robot is positioned on the floor just behind/in front of the user with adequate space, and there are no visible obstacles or hazards around the doorway. The user appears correctly oriented and actively operating the handle without hesitation.",
+      "image_path": "outputs/2026-01-01/17-23-58/human_frames/live_frame_00013.jpg"
+    },
+    {
+      "t_sec": 9.168932676315308,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "The user is standing close to the right-side door and has a firm grasp on the door handle with their right hand, actively operating it. The robot is visible on the floor just behind/left of the door edge, stationary with enough clearance from the swinging door. The corridor area around the door appears uncluttered, and there is sufficient space for the user to open the door without obstruction or evident hesitation.",
+      "image_path": "outputs/2026-01-01/17-23-58/human_frames/live_frame_00014.jpg"
+    },
+    {
+      "t_sec": 9.708765983581543,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "User is standing very close to the door on the right and has a firm grasp on the door handle with their right hand, beginning to open it. The robot is positioned just behind and slightly left of the user with adequate space, and the corner area around the door is clear of obstacles, indicating good positioning and no visible hesitation or difficulty locating the handle.",
+      "image_path": "outputs/2026-01-01/17-23-58/human_frames/live_frame_00015.jpg"
+    },
+    {
+      "t_sec": 10.226701974868774,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "The user is at the doorway on the right, clearly holding and pulling the door handle with their right hand. The door is already opened inward, providing a wide gap. The robot is positioned just outside the doorway slightly to the left, stationary and aligned with the opening. The corridor and the interior room (a restroom) appear uncluttered with ample space for safe passage; no hesitation or searching behavior is visible.",
+      "image_path": "outputs/2026-01-01/17-23-58/human_frames/live_frame_00016.jpg"
+    },
+    {
+      "t_sec": 10.75423789024353,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "The user is standing just outside an accessible restroom, holding and pulling the door handle with the right hand while the door is already open inward. The robot is on the floor slightly ahead and to the left, waiting just outside the doorway. The user is well positioned relative to the door and robot, has clearly located the handle, and there is ample unobstructed space at the threshold and inside the room for safe passage.",
+      "image_path": "outputs/2026-01-01/17-23-58/human_frames/live_frame_00017.jpg"
+    },
+    {
+      "t_sec": 11.255498886108398,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "The user is standing at an open restroom door with the interior clearly visible. The door is on the user’s right front side and the vertical pull handle is directly within easy reach of the user’s right hand. The robot is just outside the doorway, slightly ahead and to the left, stopped and facing into the room. There is ample clearance at the threshold and inside the restroom, with no visible obstacles blocking the doorway or path. The user appears properly positioned to grasp the handle and complete the door interaction without evident hesitation or confusion.",
+      "image_path": "outputs/2026-01-01/17-23-58/human_frames/live_frame_00018.jpg"
+    },
+    {
+      "t_sec": 11.75609278678894,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "unknown",
+      "user_action": "unknown",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": false,
+      "frame_description": "The user is at the doorway of an accessible restroom, holding the interior pull handle on the right-hinged door, which is already open. The robot is just outside the threshold on the left, slightly behind and clear of the swing path. There is a small floor level change at the doorway that could be a trip hazard but the passage space is otherwise unobstructed. The user appears correctly positioned and able to reach and operate the handle without visible difficulty.",
+      "image_path": "outputs/2026-01-01/17-23-58/human_frames/live_frame_00019.jpg"
+    },
+    {
+      "t_sec": 12.266660690307617,
+      "scene_objects": [],
+      "target_object": "unknown",
+      "target_state": "completed",
+      "user_action": "pass",
+      "robot_action": "unknown",
+      "obstacles_present": false,
+      "task_complete": true,
+      "frame_description": "The user stands just outside an accessible restroom with the door already open to the right. The interior space is visible and unobstructed. A horizontal grab bar/handle on the open door is directly to the user’s right at reachable height, so the user can easily locate and hold the handle. The robot is positioned slightly behind and to the left of the doorway, stopped and waiting. There is adequate clearance at the threshold and inside the room, with no visible obstacles or hazards.",
+      "image_path": "outputs/2026-01-01/17-23-58/human_frames/live_frame_00020.jpg"
+    }
+  ],
+  "info_sufficiency": {
+    "target_seen": false,
+    "approach_observed": false,
+    "completion_observed": false,
+    "task_completed": false
+  }
+}
+
+Determine if what is the main mistake the user made across the timeline and write in the timeline consistently, e.g. too far from the door, wrong search region, dangerous behavior, etc.
+
+Required decision schema:
+{
+  "success": "boolean - did user successfully complete the navigation task",
+  "navigation_quality": "enum - excellent|good|fair|poor|very_poor",
+  "time_efficiency": "float - actual_time / target_time ratio",
+  "safety_rating": "enum - excellent|good|fair|poor|very_poor",
+  "following_technique": "enum - excellent|good|fair|poor|very_poor",
+  "communication_effectiveness": "boolean - was user-robot communication clear",
+  "trust_level": "enum - excellent|good|fair|poor|very_poor",
+  "issues_encountered": ["list of any problems"],
+  "result_summary": "Brief outcome description",
+  "timeline_summary": "string - detailed chronological summary of what the user did at key timestamps, explicitly stating the timing and actions (e.g., 'At 0.5s: user established connection with guide dog. At 2.1s: user followed left turn cue. At 5.3s: user maintained proper distance. At 8.7s: user arrived at door.'). This summary will be used as input for coaching instruction generation."
+}
